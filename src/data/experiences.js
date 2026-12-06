@@ -2284,9 +2284,13 @@ function srmTenure() {
     };
 }
 
+// Roles kept in this file but not shown on the site. Vosyn was hidden on
+// 2026-12-06 at Pavan's request; its full record above is the backup.
+// To show it again, move it back into `experiences` (after 100 Miles of Summer).
+export const hiddenExperiences = [byId.vosyn];
+
 export const experiences = [
     byId["100mos"],
-    byId.vosyn,
     byId.krowd,
     byId["unt-ai-first"],
     srmTenure(),
