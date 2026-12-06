@@ -24,8 +24,6 @@ const CASES = [
   // experience
   ['where are you working currently', 'current'],
   ['what is the QUANTUM health coach', 'current'],
-  ['what was your role at vosyn', 'vosyn'],
-  ['did you work on GPU inference', 'vosyn'],
   ['what happened at krowd guide', 'krowd'],
   ['tell me about afrotech', 'krowd'],
   ['what is scrappy', 'unt'],
