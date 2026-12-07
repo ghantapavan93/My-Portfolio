@@ -1143,7 +1143,7 @@ export function ProjectsSection() {
     },
     {
       title: "Verity",
-      description: "Contract-review workbench: a local Qwen3 8B model answers in a fixed JSON schema, code checks every quote word-for-word against the document and sets the status, and a person confirms. Each run rebuilds to the same hash. Not affiliated with Ivo.",
+      description: "Contract-review workbench: a local Qwen3 8B model answers in a fixed JSON schema, code checks every quote word-for-word against the document and sets the status, and a person confirms. Each run rebuilds to the same hash.",
       tags: ["FastAPI", "Next.js", "Ollama (Qwen3 8B)", "BM25 Retrieval", "Property-based Tests"],
       imageUrl: [
         "/projects/verity/1.webp",
