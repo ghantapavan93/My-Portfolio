@@ -1,1 +1,4 @@
 *.mp4 filter=lfs diff=lfs merge=lfs -text
+# Demo walkthroughs linked from the project READMEs: plain blobs, not LFS, so serving them does not
+# depend on the LFS bandwidth quota.
+public/demos/*.mp4 -filter -diff -merge -text binary

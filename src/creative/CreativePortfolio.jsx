@@ -5,6 +5,7 @@ import { IntroCinema } from '../components/story/IntroCinema'
 import { CapabilitiesSection } from '../components/CapabilitiesSection'
 import { Incident } from '../components/story/Incident'
 import { FeaturedProjects } from '../components/FeaturedProjects'
+import { RecentWork } from '../components/RecentWork'
 import { ProjectsSection } from '../components/ProjectsSection'
 import { ExperienceSection } from '../components/ExperienceSection'
 import { SkillsSection } from '../components/SkillsSection'
@@ -29,6 +30,7 @@ export default function CreativePortfolio() {
 
           {/* #projects wraps the top 3 + the full grid so "Projects" lands at the top. */}
           <section id="projects">
+            <RecentWork />
             <FeaturedProjects />
             <ProjectsSection />
           </section>
