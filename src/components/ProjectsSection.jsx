@@ -1128,15 +1128,17 @@ export function ProjectsSection() {
   // proof-of-concept and in-progress work.
   const cards = [
     {
-      title: "Move Relay",
-      description: "Verified handoff infrastructure for home-services moves: one move arrives on three channels that disagree, and when a provider's reply is lost the system enters UNKNOWN, refuses the blind retry, and reconciles — one order, never two. 596 tests against a real Postgres.",
-      tags: ["TypeScript", "Next.js", "PostgreSQL", "Transactional Outbox", "Playwright"],
-      imageUrl: "/projects/moverelay/demo.webp",
-      liveUrl: "https://utility-connect-move-relay.vercel.app",
-      githubUrl: "https://github.com/ghantapavan93/Utility-Connect---Move-Relay",
-      caseStudyUrl: "/work/move-relay",
+      title: "Backstop",
+      description: "Change control and regression testing for business-critical AI workflows: versioned, effective-dated rules, eight behavioural contracts gating model output, paired statistics on held-out calls, and a hash-chained audit log. 524 backend + 258 frontend tests. Synthetic transcripts.",
+      tags: ["FastAPI", "React", "TypeScript", "PostgreSQL", "Ollama", "Terraform"],
+      imageUrl: [
+        "/projects/backstop/1.webp",
+        "/projects/backstop/2.webp",
+        "/projects/backstop/3.webp"
+      ],
+      githubUrl: "https://github.com/ghantapavan93/backstop",
       highlight: true,
-      categories: ["Backend", "AI", "Full-stack"],
+      categories: ["AI", "Backend", "Full-stack"],
       badge: "Proof of concept",
     },
     {
@@ -1148,23 +1150,37 @@ export function ProjectsSection() {
         "/projects/verity/2.webp",
         "/projects/verity/3.webp"
       ],
-      githubUrl: "https://github.com/ghantapavan93/Verity",
+      githubUrl: "https://github.com/ghantapavan93/verity",
       highlight: true,
       categories: ["AI", "Backend", "Full-stack"],
       badge: "Proof of concept",
     },
     {
-      title: "Backstop",
-      description: "Change control and regression testing for business-critical AI workflows: versioned, effective-dated rules, eight behavioural contracts gating model output, paired statistics on held-out calls, and a hash-chained audit log. 389 backend + 255 frontend tests. Synthetic transcripts.",
-      tags: ["FastAPI", "React", "TypeScript", "PostgreSQL", "Ollama", "Terraform"],
+      title: "Verified Recovery Agent",
+      description: "An agent that decides from evidence whether a manufacturing line actually recovered after a fix, not just whether the work order closed, and reopens the incident on relapse. A deterministic closure check decides; the model only proposes. 42 of 42 scripted eval variants pass. Synthetic data; the hosted demo runs an earlier build.",
+      tags: ["AI Agent", "Manufacturing", "Recovery Verification", "Anomaly Detection", "Prototype"],
       imageUrl: [
-        "/projects/backstop/1.webp",
-        "/projects/backstop/2.webp",
-        "/projects/backstop/3.webp"
+      "/projects/efficastvra/1.webp",
+      "/projects/efficastvra/2.webp",
+      "/projects/efficastvra/3.webp",
+      "/projects/efficastvra/4.webp"
       ],
-      githubUrl: "https://github.com/ghantapavan93/EIP-Proto",
+      liveUrl: "https://efficast-vra.vercel.app",
+      githubUrl: "https://github.com/ghantapavan93/verified-recovery-agent",
       highlight: true,
-      categories: ["AI", "Backend", "Full-stack"],
+      categories: ["AI", "Backend"],
+      badge: "Proof of concept",
+    },
+    {
+      title: "Move Relay",
+      description: "Verified handoff infrastructure for home-services moves: one move arrives on three channels that disagree, and when a provider's reply is lost the system enters UNKNOWN, refuses the blind retry, and reconciles — one order, never two. 596 tests against a real Postgres.",
+      tags: ["TypeScript", "Next.js", "PostgreSQL", "Transactional Outbox", "Playwright"],
+      imageUrl: "/projects/moverelay/demo.webp",
+      liveUrl: "https://utility-connect-move-relay.vercel.app",
+      githubUrl: "https://github.com/ghantapavan93/Utility-Connect---Move-Relay",
+      caseStudyUrl: "/work/move-relay",
+      highlight: true,
+      categories: ["Backend", "AI", "Full-stack"],
       badge: "Proof of concept",
     },
     {
@@ -1349,22 +1365,6 @@ export function ProjectsSection() {
       githubUrl: "https://github.com/ghantapavan93/FanFlow-AI",
       highlight: true,
       categories: ["AI", "Frontend", "Product"],
-      badge: "Proof of concept",
-    },
-    {
-      title: "EfficastVRA — Proof of Recovery",
-      description: "An AI agent that verifies a manufacturing line actually recovered after a fix — not just that the work order closed — and reopens on relapse. Independent, Efficast-aligned prototype on synthetic data (not affiliated with Efficast).",
-      tags: ["AI Agent", "Manufacturing", "Recovery Verification", "Anomaly Detection", "Prototype"],
-      imageUrl: [
-      "/projects/efficastvra/1.webp",
-      "/projects/efficastvra/2.webp",
-      "/projects/efficastvra/3.webp",
-      "/projects/efficastvra/4.webp"
-      ],
-      liveUrl: "https://efficast-vra.vercel.app",
-      githubUrl: "https://github.com/ghantapavan93/EfficastVRA",
-      highlight: true,
-      categories: ["AI", "Backend"],
       badge: "Proof of concept",
     },
     {

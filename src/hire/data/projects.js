@@ -101,16 +101,16 @@ export const PROJECTS = [
   {
     slug: 'efficastvra',
     badge: 'Proof of concept',
-    title: 'EfficastVRA — Proof of Recovery',
+    title: 'Verified Recovery Agent',
     summary:
       'An agent that checks whether a manufacturing line actually recovered after a fix — not just that the work order closed — and reopens it on relapse.',
     categories: ['AI', 'Backend'],
-    proof: ['A deterministic verifier decides; the LLM only proposes', '0 false closures across 5 synthetic failure scenarios'],
+    proof: ['A deterministic verifier decides; the LLM only proposes', '42 of 42 scripted eval variants pass, including relapses and out-of-order evidence'],
     stack: ['FastAPI', 'SQLModel', 'Next.js', 'MCP'],
-    status: 'Independent prototype · synthetic data · not affiliated with Efficast',
+    status: 'Independent prototype · synthetic data · hosted demo runs an earlier build',
     image: '/projects/efficastvra/1.webp',
-    imageAlt: 'EfficastVRA recovery verification view',
-    links: { live: 'https://efficast-vra.vercel.app', code: 'https://github.com/ghantapavan93/EfficastVRA' },
+    imageAlt: 'Verified Recovery Agent recovery verification view',
+    links: { live: 'https://efficast-vra.vercel.app', code: 'https://github.com/ghantapavan93/verified-recovery-agent' },
     group: 'systems',
   },
   {
