@@ -112,7 +112,7 @@ export const contributionsData = [
         highlights: [
             "Trained deep learning models on large-scale audio datasets with noise augmentation",
             "Implemented encoder-decoder architecture achieving real-time speech enhancement",
-            "Navigated full peer-review cycle and published in IJFMR"
+            "Published in IJFMR"
         ],
         skills: ["Machine Learning", "Deep Learning", "Data Processing", "Research", "Technical Writing", "Python"],
         proofTags: ["Published", "Paper", "ML", "Link"],
