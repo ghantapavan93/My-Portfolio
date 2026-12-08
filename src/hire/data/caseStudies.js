@@ -74,28 +74,27 @@ export const CASE_STUDIES = {
       'Scanning hours of CCTV footage for a described suspect or a developing incident is slow, and detection-only tools raise an alert at every shadow.',
     problem: [
       'Security staff need to know which moments matter and why — not a stream of bounding boxes.',
-      'The team had a hackathon weekend to show that detection plus language understanding could turn footage into meaningful, reviewable alerts.',
+      'The team had a hackathon weekend to show that a vision-language model could turn footage into meaningful, reviewable alerts.',
     ],
     decisions: [
       {
-        title: 'Detect first, then describe',
-        why: 'YOLOv8 finds people in sampled frames; only then does a vision model summarise the scene, which keeps model calls to the frames that matter.',
+        title: 'Describe frames in plain language',
+        why: 'gpt-4o-mini describes each sampled frame and summarises the video, so a reviewer reads what happened instead of scrubbing footage.',
       },
       {
-        title: 'Keyword gate before an alert',
-        why: 'A crime-term filter over the scene summary decides what is flagged, so the language model never raises an alert on its own say-so.',
+        title: 'Keyword check for alerts',
+        why: 'A frame is flagged when its description contains a crime-related keyword. Simple and transparent, though it still depends on the model\u2019s wording.',
       },
       {
         title: 'Match suspects by description',
-        why: 'MiniLM sentence embeddings compare a witness’s text description with each detected person’s summary.',
+        why: 'MiniLM sentence embeddings compare a witness’s text description with each video’s summary.',
       },
     ],
     architecture: [
-      { name: 'Frame sampling', detail: 'Video frames captured every 0.25 s.' },
-      { name: 'Detection', detail: 'YOLOv8 locates people.' },
-      { name: 'Scene analysis', detail: 'GPT-4o-mini summarises each flagged frame; a keyword check marks likely incidents.' },
-      { name: 'Suspect matching', detail: 'Sentence embeddings rank people against a text description.' },
-      { name: 'Review app', detail: 'Streamlit dashboard with alerts and summaries.' },
+      { name: 'Frame sampling', detail: 'OpenCV saves frames at a set interval (1 s by default in the code).' },
+      { name: 'Scene analysis', detail: 'GPT-4o-mini describes each frame; a keyword check marks likely incidents.' },
+      { name: 'Suspect matching', detail: 'Sentence embeddings compare a text description with each video summary.' },
+      { name: 'Review app', detail: 'Streamlit app showing each video with its model-written summaries.' },
     ],
     next: {
       title: 'What I designed for the next version',
@@ -107,12 +106,12 @@ export const CASE_STUDIES = {
       ],
     },
     execution: [
-      'Python pipeline with YOLOv8, GPT-4o-mini via LangChain, and sentence-transformers.',
-      'Tested on a 15-video set of simulated CCTV scenarios; the README reports 3–5 seconds from frame to flag.',
+      'Python pipeline with OpenCV, GPT-4o-mini via LangChain, and sentence-transformers. The README also describes YOLOv8 detection, which the committed code does not call.',
+      'Run on the ten test videos in the repo. The README reports 15 videos and 3–5 seconds from frame to flag; the code does not measure that.',
       'Won GradInnoHack 2025 as a team.',
     ],
     outcome: {
-      proof: ['GradInnoHack 2025 winner (team)', '3–5 s from frame to flag on the test set', 'Suspect search from a plain-text description'],
+      proof: ['GradInnoHack 2025 winner (team)', 'Frame-by-frame descriptions with keyword alerts', 'Suspect search from a plain-text description'],
       limitations: [
         'A hackathon prototype: no automated tests and no customer deployment.',
         'Team project — the original repository belongs to a teammate; my copy is linked.',
@@ -121,12 +120,12 @@ export const CASE_STUDIES = {
   },
 
   'project-h': {
-    role: 'Product, frontend, backend, AI',
+    role: 'Team project (contributor); the original repository belongs to a teammate',
     context:
-      'Fitness apps collect a lot of data and explain very little of it. I wanted a coach that talks about your own plan and progress in plain language.',
+      'Fitness apps collect a lot of data and explain very little of it. The team wanted a coach that talks about your own plan and progress in plain language.',
     problem: [
       'People get generic advice from chatbots and generic plans from apps; neither adapts to their goals, schedule and preferences.',
-      'The product had to be simple enough for non-technical users and cheap enough to run on a small budget.',
+      'The product had to be simple enough for non-technical users.',
     ],
     decisions: [
       {
@@ -135,25 +134,25 @@ export const CASE_STUDIES = {
       },
       {
         title: 'Prompts as versioned files',
-        why: 'Each feature’s prompt lives in its own file on the server, so behaviour changes are reviewable in code, not hidden in a dashboard.',
+        why: 'Prompts are built on the server, with the workout and diet prompts in their own files, so behaviour changes are reviewable in code.',
       },
       {
         title: 'Managed auth and data',
-        why: 'Firebase Auth and Firestore removed infrastructure work, so time went into the product.',
+        why: 'Firebase Auth and Firestore removed infrastructure work, so the team’s time went into the product.',
       },
     ],
     architecture: [
       { name: 'Client', detail: 'React + Vite + Tailwind app.' },
-      { name: 'API', detail: 'Auth middleware; coach, diet, workout and questionnaire routes.' },
-      { name: 'AI service', detail: 'Python and OpenAI APIs with per-feature prompt files, structured outputs and evaluation gates.' },
+      { name: 'API', detail: 'Node.js and Express: auth middleware; coach, diet, workout and questionnaire routes.' },
+      { name: 'AI service', detail: 'OpenAI API calls (gpt-4o-mini, gpt-4o) with prompts built on the server.' },
       { name: 'Data', detail: 'Firebase Auth and Firestore.' },
     ],
     execution: [
-      'Built and shipped the MVP end-to-end: questionnaire, AI coach, workout and diet plans, and sleep analytics.',
+      'The team built and shipped the MVP: questionnaire, AI coach, workout and diet plans, and sleep analytics from a CSV upload.',
       'Deployed to a live domain, projhealth.com.',
     ],
     outcome: {
-      proof: ['Live at projhealth.com', 'Evaluation gates for 20,000+ biometric signals', 'Coach, workout, diet and sleep in one flow'],
+      proof: ['Live at projhealth.com', 'Coach, workout, diet and sleep in one flow'],
       limitations: ['An MVP — no automated tests yet.', 'Not a medical device and not a source of medical advice.'],
     },
   },

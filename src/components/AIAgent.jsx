@@ -24,13 +24,9 @@ const SUGGESTED = [
 ];
 
 // Questions with a pre-recorded answer in Pavan's cloned voice.
-// Nothing is mapped right now. The recordings in public/voice/ state figures
-// and claims that no longer match the CV, so these questions answer as text:
-// - faq-strongest-project describes EagleEye's designed architecture as built.
-// - faq-why-strong-engineer says 270,000 people use the coach (CV: 5,000–10,000
-//   subscribers, rollout to the 270K+ community in progress).
-// - faq-ai-engineer-fit says "hundreds of thousands of users" and LangChain.
-// Re-record with CV-matching wording before mapping a question here again.
+// Nothing is mapped right now. The old faq-*.wav recordings stated figures
+// and claims that did not match the CV, so they were deleted (see git history).
+// Record new clips with CV-matching wording before mapping a question here.
 const QUESTION_CLIPS = {};
 
 // Contextual follow-ups shown after an answer — the conversation never dead-ends.
@@ -250,7 +246,7 @@ export function AIAgent() {
               <div>
                 <p className="text-sm font-bold leading-tight">GPK</p>
                 <p className="text-[11px] text-muted-foreground leading-tight">
-                  {loading ? 'thinking…' : speakingClip ? 'speaking — my real voice' : "Pavan's AI twin · real answers, zero fluff"}
+                  {loading ? 'thinking…' : speakingClip ? 'speaking — AI clone of my voice' : "Pavan's AI twin · real answers, zero fluff"}
                 </p>
               </div>
             </div>
@@ -259,7 +255,7 @@ export function AIAgent() {
                 onClick={toggleVoicePref}
                 className="h-8 w-8 flex items-center justify-center rounded-full hover:bg-white/10 transition-colors"
                 aria-label={voiceOn ? 'Turn voice off' : 'Turn voice on'}
-                title={voiceOn ? 'Voice on — answers play in my real voice' : 'Voice off'}
+                title={voiceOn ? 'Voice on — answers play in an AI clone of my voice' : 'Voice off'}
               >
                 {voiceOn ? <Volume2 className="w-4 h-4 text-primary" /> : <VolumeX className="w-4 h-4 text-muted-foreground" />}
               </button>

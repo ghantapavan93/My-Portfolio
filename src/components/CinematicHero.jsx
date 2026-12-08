@@ -95,7 +95,7 @@ export function CinematicHero() {
         <div className="mb-5 opacity-40 group-hover/hero:opacity-90 [@media(hover:none)]:opacity-100 transition-opacity duration-700">
           <span className="inline-flex items-center gap-1.5 rounded-full bg-white/[0.04] backdrop-blur-sm border border-white/10 px-3 py-1.5 text-[10px] font-medium tracking-[0.3em] uppercase text-white/70">
             <Sparkles className="h-3 w-3 text-blue-300/80" />
-            AI avatar · my real voice
+            AI avatar · AI clone of my voice
           </span>
         </div>
 

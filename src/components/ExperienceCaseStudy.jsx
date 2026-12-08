@@ -9,10 +9,9 @@ import { ThematicBackground } from './experience/ThematicBackground';
 import { VoiceButton } from './VoiceButton';
 
 // Roles with a recorded "hear it from me" story in Pavan's cloned voice.
-// Nothing is mapped right now: faq-100mos says 270,000 people use the coach,
-// faq-unt says "submissions" rose 53% (CV: successful project completion ~53%),
-// and faq-krowdguide has no recording (the URL served the HTML page).
-// Re-record with CV-matching wording before mapping a role here again.
+// Nothing is mapped right now. The old faq-*.wav recordings stated figures
+// that did not match the CV, so they were deleted (see git history).
+// Record new clips with CV-matching wording before mapping a role here.
 const EXPERIENCE_CLIPS = {};
 
 export const ExperienceCaseStudy = ({ id, onClose }) => {

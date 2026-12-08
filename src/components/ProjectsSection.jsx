@@ -32,14 +32,14 @@ export function ProjectsSection() {
   const projectHLearnMore = {
     id: "project-h",
     title: "Project-H",
-    tagline: "AI-Powered Health & Fitness Assistant",
-    description: "A full-stack AI-driven health assistant that integrates wearable data from Apple Watch and WHOOP to generate personalized fitness, diet, and sleep plans. Powered by LLMs and RAG, it delivers real-time coaching with smart visualizations. Meet 'Oats'—your intelligent health companion that turns biometric data into actionable insights.",
-    role: "Full-Stack AI Engineer",
-    timeline: "8 weeks",
+    tagline: "AI Health & Fitness Coach (team MVP)",
+    description: "A team-built MVP health and fitness app with an AI coach called 'Oats'. A questionnaire captures goals once; the coach, workout plans, nutrition plans and sleep analytics build on that profile. The original repository belongs to a teammate; my fork is linked.",
+    role: "Team project (contributor)",
+    timeline: "MVP",
     type: "HealthTech AI Platform",
     liveUrl: "https://projhealth.com",
     repoUrl: "https://github.com/ghantapavan93/project-h",
-    technologies: ["React", "Flask", "OpenAI GPT-4o", "Tailwind CSS", "Apple HealthKit", "RAG", "Recharts", "Machine Learning"],
+    technologies: ["React", "Vite", "Tailwind CSS", "Recharts", "Node.js", "Express", "Firebase", "OpenAI API"],
     heroImage: "/projects/project-h/thumbnail.webp",
     gallery: [
       "/projects/project-h/thumbnail.webp"
@@ -47,59 +47,52 @@ export function ProjectsSection() {
     story: [
       {
         type: "intro",
-        heading: "Motivation: Intelligent Health, Accessible Anywhere",
-        text: "With my family in healthcare and my own fitness journey, I wanted to create an intelligent health companion that merges AI reasoning with real biometric data. The vision: actionable insights from your wearables, accessible anytime, powered by generative AI that truly understands your health context."
+        heading: "Motivation",
+        text: "Fitness apps collect a lot of data and explain very little of it. The goal was a coach that talks about your own plan and progress in plain language."
       },
       {
         type: "feature_split",
-        heading: "'Oats' — Your AI Health Coach",
-        text: "Oats is powered by GPT-4o + RAG, with structured outputs and evaluation gates for 20,000+ biometric signals. Ask questions like 'Why am I tired today?' and get evidence-backed answers referencing your sleep stages, HRV, strain, and recovery. Multi-turn dialogue keeps context across the entire conversation.",
-        bullets: ["LLM + RAG for Personalized Coaching", "Evaluation Gates for 20,000+ Biometric Signals", "Multi-Turn Context Awareness"],
+        heading: "'Oats' — the AI coach",
+        text: "Oats answers questions about your plan and progress using the OpenAI API (gpt-4o-mini and gpt-4o in the code). The prompts are built on the server, with the workout and diet prompts in their own files.",
+        bullets: ["OpenAI API, prompts kept on the server", "Builds on the onboarding questionnaire", "Firebase Auth and Firestore"],
         image: "/projects/project-h/thumbnail.webp",
-        imageCaption: "Oats AI Coach Interface",
+        imageCaption: "Oats AI coach interface",
         reverse: false
       },
       {
         type: "feature_split",
-        heading: "Sleep Intelligence Dashboard",
-        text: "Visualize REM, Core, and Deep sleep with interactive pie charts and timelines. The system parses Apple Health XML to extract sleep stages, then correlates them with recovery scores and strain metrics. Users see exactly how their sleep quality impacts next-day performance.",
-        bullets: ["Custom XML Parser for Apple Health", "REM/Core/Deep Visualizations", "Recovery Score Correlation"],
+        heading: "Sleep analytics",
+        text: "Users upload sleep data as a CSV file. The app summarises duration and sleep stages and charts them with Recharts, and the coach can use that summary as context.",
+        bullets: ["CSV upload (PapaParse)", "Sleep-stage charts", "Summary passed to the coach"],
         image: "/projects/project-h/thumbnail.webp",
-        imageCaption: "Sleep Analytics Dashboard",
+        imageCaption: "Sleep analytics dashboard",
         reverse: true
       },
       {
         type: "feature_split",
-        heading: "Personalized Meal & Workout Plans",
-        text: "The platform generates custom meal and workout plans based on your goals (weight loss, muscle gain, endurance) and current biometrics. Rule-based logic adapts suggestions in real-time: high strain? Suggest recovery meals. Low HRV? Recommend lighter workouts.",
-        bullets: ["Goal-Based Plan Generation", "Real-Time Biometric Adaptation", "Nutrition + Workout Sync"],
+        heading: "Workout and meal plans",
+        text: "Workout and diet plans are generated from the user's goals and preferences in the questionnaire, each through its own prompt and API route.",
+        bullets: ["Goal-based plan generation", "Separate workout and diet routes", "Prompts versioned in the repo"],
         image: "/projects/project-h/thumbnail.webp",
-        imageCaption: "Custom Meal & Workout Planner",
+        imageCaption: "Workout and meal planner",
         reverse: false
       },
       {
         type: "grid",
         heading: "Technical Architecture",
         items: [
-          { title: "Frontend", desc: "React + Tailwind for responsive, modular health dashboards.", icon: "Layout" },
-          { title: "Backend", desc: "Flask REST API with Apple HealthKit \u0026 WHOOP integration.", icon: "Server" },
-          { title: "AI Engine", desc: "GPT-4o + RAG with FAISS for biometric-grounded coaching.", icon: "Zap" },
-          { title: "Visualization", desc: "Recharts for sleep, recovery, and performance graphs.", icon: "Database" }
+          { title: "Frontend", desc: "React + Vite + Tailwind, with Recharts for the dashboards.", icon: "Layout" },
+          { title: "Backend", desc: "Node.js and Express: auth middleware plus coach, diet, workout and questionnaire routes.", icon: "Server" },
+          { title: "AI", desc: "OpenAI API calls with prompts kept on the server.", icon: "Zap" },
+          { title: "Data", desc: "Firebase Auth and Firestore.", icon: "Database" }
         ]
       },
       {
-        type: "intro",
-        heading: "Challenges \u0026 Solutions",
-        text: "**Challenge 1:** Parsing Apple Health XML accurately → Built custom XML parser with strict validation. **Challenge 2:** Responsive UI for complex health data → Modular React components + Recharts. **Challenge 3:** Multi-turn LLM dialogue → Implemented session-based context management with OpenAI API. **Challenge 4:** Adapting suggestions to biometrics → Rule-based logic + synthetic WHOOP datasets for real-time personalization."
-      },
-      {
         type: "grid",
-        heading: "Results \u0026 Impact",
+        heading: "Status",
         items: [
-          { title: "Demo Success", desc: "Simulates real-world use cases with synthetic data.", icon: "CheckCircle2" },
-          { title: "User Feedback", desc: "Highly positive reviews for usability \u0026 content accuracy.", icon: "Star" },
-          { title: "Recognition", desc: "Praised by mentors for bridging tech with health.", icon: "Award" },
-          { title: "Structured Outputs", desc: "Structured outputs with evaluation gates before coaching reaches the user.", icon: "Zap" }
+          { title: "Live MVP", desc: "Deployed at projhealth.com.", icon: "CheckCircle2" },
+          { title: "Limitations", desc: "No automated tests yet. Not a medical device and not a source of medical advice.", icon: "Star" }
         ]
       }
     ]
@@ -446,14 +439,14 @@ export function ProjectsSection() {
   const eagleEyeLearnMore = {
     id: "eagle-eye",
     title: "EagleEye AI",
-    tagline: "Safety-First, AI-Powered Video Intelligence Platform",
-    description: "EagleEye AI is evolving into a full safety + incident intelligence platform—not just a 'camera demo.' It turns surveillance into a real-time, evidence-grounded decision system: detect risk, explain why, attach proof, and route alerts. Designed like a SOC platform for the physical world, it prioritizes deterministic reasoning and operator trust.",
-    role: "AI Engineer & Architect",
-    timeline: "2024",
-    type: "Enterprise Safety Platform",
+    tagline: "Hackathon prototype: AI-assisted CCTV review (team, GradInnoHack 2025)",
+    description: "A team hackathon prototype that turns recorded CCTV video into reviewable alerts. It samples frames from each video, gpt-4o-mini describes every frame, and a keyword check over those descriptions flags likely incidents. The original repository belongs to a teammate; my copy is linked.",
+    role: "Hackathon team member",
+    timeline: "2025",
+    type: "Hackathon prototype",
     liveUrl: "https://fardeen210-eagle-eye-ai-streamlitapp-cebf0r.streamlit.app/",
     repoUrl: "https://github.com/ghantapavan93/Eagle-Eye-AI/tree/main/Eagle-Eye-AI-main",
-    technologies: ["Python", "FastAPI", "OpenCV", "PyTorch", "Docker", "AWS", "Multimodal LLM", "Vector Search"],
+    technologies: ["Python", "OpenCV", "OpenAI gpt-4o-mini (vision)", "LangChain", "sentence-transformers", "Streamlit"],
     heroImage: "/projects/EagleEye AI/thumbnail.webp",
     gallery: [
       "/projects/EagleEye AI/thumbnail.webp"
@@ -461,60 +454,34 @@ export function ProjectsSection() {
     story: [
       {
         type: "intro",
-        heading: "North Star: Production Safety",
-        text: "Most CCTV AI projects are 'box detection.' EagleEye AI is designed like a SOC platform for the physical world. From video → to incident → to action. It features deterministic-first reasoning, evidence bundles (timestamps, frames), and operator-grade workflows. If a security operator opens EagleEye AI, it feels like a production safety platform."
+        heading: "The problem",
+        text: "Investigators often get a description of a suspect and then scan hours of footage by hand. The team set out to show that a vision-language model could turn footage into short, reviewable alerts."
       },
       {
         type: "grid",
-        heading: "Core Principles",
+        heading: "What the hackathon code does",
         items: [
-          { title: "Evidence > Eloquence", desc: "Every summary must map to visible cues + time anchors. No evidence = no escalation.", icon: "Shield" },
-          { title: "Deterministic First", desc: "Risk scores decided by rules + physics first. LLM is for explanation, not decision-making.", icon: "Zap" },
-          { title: "Operator Trust", desc: "Validation in <15s. Every incident ships with before/during/after context.", icon: "CheckCircle2" },
-          { title: "Privacy-by-Design", desc: "Face-blur modes, retention policies, and audit trails are core features.", icon: "Lock" }
+          { title: "Frame sampling", desc: "OpenCV saves frames at a configurable interval per video (1 s by default in the code).", icon: "Zap" },
+          { title: "Scene description", desc: "gpt-4o-mini, called through LangChain, describes each saved frame and summarises the video.", icon: "CheckCircle2" },
+          { title: "Keyword check", desc: "A frame is flagged when its description contains a crime-related keyword (crime, weapon, gun, robbery, assault, suspect and others).", icon: "Lock" },
+          { title: "Review app", desc: "A Streamlit app shows each video with its model-written summaries.", icon: "Shield" }
         ]
       },
       {
-        type: "intro", // Using intro style for Architecture overview
-        heading: "Platform Architecture (V2)",
-        text: "Built like a real system with distinct layers: **A) Ingestion** (RTSP/ONVIF), **B) Event Fabric** (Signal Bus), **C) Threat Understanding** (Temporal Behavior), **D) Risk Scoring** (Deterministic Truth), **E) Multimodal Reporting** (Grounded LLM), **F) Operator Console** (Triage UI), and **G) Feedback Loop** (Regression Testing)."
-      },
-      {
         type: "feature_split",
-        heading: "Solving Real-World Noise",
-        text: "Challenge: 'Movement = Danger' causes false positives. Solution: A two-stage gating design. signals + heuristics build the event first, then a threat lexicon filter applies. For low-light/blur, we use multi-frame context and peak-motion keyframes, bundling evidence so human review is fast even if model confidence drops.",
-        bullets: ["Two-Stage Gating", "Multi-Frame Context", "Evidence Bundling"],
+        heading: "Suspect search",
+        text: "A separate script embeds a plain-text suspect description with sentence-transformers (all-MiniLM-L6-v2), compares it with each video's summary, and prints the videos that match.",
+        bullets: ["sentence-transformers matching", "Summaries and alerts saved to CSV", "Streamlit review app"],
         image: "/projects/EagleEye AI/thumbnail.webp",
-        imageCaption: "Noise Filtering & Evidence Bundling",
+        imageCaption: "Hackathon demo",
         reverse: false
       },
       {
-        type: "feature_split",
-        heading: "Halt Hallucinations & Cost",
-        text: "Surveillance AI cannot invent weapons. We use constrained prompts ('describe only visible') and force timestamp references. To manage compute cost, we use dynamic sampling—only 'promising' time windows get expensive reasoning, keeping throughput practical on modest infra.",
-        bullets: ["Constrained Prompts", "Dynamic Sampling", "Visual-Only Grounding"],
-        image: "/projects/EagleEye AI/thumbnail.webp",
-        imageCaption: "Cost-Aware AI Reasoning",
-        reverse: true
-      },
-      {
         type: "grid",
-        heading: "Results & Impact",
+        heading: "Limits, and what I would build next",
         items: [
-          { title: "High-Signal", desc: "Converts long video into specific incident candidates.", icon: "Zap" },
-          { title: "Reduced Workload", desc: "Reviewers see only threat-aligned events.", icon: "CheckCircle2" },
-          { title: "Explainable", desc: "Audit-friendly bundles with explainable decisions.", icon: "FileText" },
-          { title: "Performance", desc: "Optimized frames/sec on CPU vs GPU.", icon: "Activity" }
-        ]
-      },
-      {
-        type: "grid",
-        heading: "Future Integrations",
-        items: [
-          { title: "Security Ops", desc: "Slack/Teams alerts, Twilio SMS, Jira tickets.", icon: "Bell" },
-          { title: "SOC/SIEM", desc: "Splunk/Sentinel export, SOAR webhooks.", icon: "Server" },
-          { title: "VMS Connectors", desc: "Inject incidents back into standard VMS timelines.", icon: "Video" },
-          { title: "IoT Triggers", desc: "Correlate with access control (badges) and sensors.", icon: "Wifi" }
+          { title: "Limits", desc: "A hackathon prototype run on ten recorded test videos in the repo: no person detection wired into the code yet (the README describes YOLOv8), no automated tests, and no deployment beyond the demo.", icon: "Activity" },
+          { title: "Next (design, not built)", desc: "Deterministic risk scoring (motion, trajectory, dwell) decides severity and the model only explains it; every alert carries its frame and timestamp; an evaluation harness from day one.", icon: "FileText" }
         ]
       }
     ]
@@ -1275,9 +1242,9 @@ export function ProjectsSection() {
       badge: "Proof of concept",
     },
     {
-      title: "Project-H: AI-Powered Health Platform",
-      description: "AI-powered health coaching solution using Python and OpenAI APIs: production-ready prototypes with structured outputs and evaluation gates for 20,000+ biometric signals, with the 'Oats' AI coach.",
-      tags: ["Python", "OpenAI", "Structured Outputs", "Machine Learning"],
+      title: "Project-H: AI Health & Fitness Coach",
+      description: "Team MVP with the 'Oats' AI coach, workout and meal plans, and sleep analytics. React, Node/Express, Firebase and the OpenAI API. The original repository belongs to a teammate; my fork is linked.",
+      tags: ["React", "Node.js", "Firebase", "OpenAI"],
       imageUrl: "/projects/project-h/thumbnail.webp",
       liveUrl: "https://projhealth.com",
       githubUrl: "https://github.com/ghantapavan93/project-h",
@@ -1575,8 +1542,8 @@ export function ProjectsSection() {
     },
     {
       title: "EagleEye AI",
-      description: "Safety-First, AI-Powered Video Intelligence Platform. Turns surveillance into real-time, evidence-grounded decision systems with deterministic reasoning and privacy-by-design.",
-      tags: ["Computer Vision", "Deep Learning", "Python", "OpenCV"],
+      description: "Team hackathon prototype (GradInnoHack 2025): gpt-4o-mini describes sampled CCTV frames, and a keyword check over the descriptions flags likely incidents.",
+      tags: ["Computer Vision", "Python", "OpenCV", "LangChain"],
       imageUrl: "/projects/EagleEye AI/thumbnail.webp",
       liveUrl: "https://fardeen210-eagle-eye-ai-streamlitapp-cebf0r.streamlit.app/",
       githubUrl: "https://github.com/ghantapavan93/Eagle-Eye-AI/tree/main/Eagle-Eye-AI-main",
@@ -1648,8 +1615,6 @@ export function ProjectsSection() {
           <p className="text-muted-foreground max-w-2xl mx-auto text-sm md:text-base">
             Filter by area — live demos, source code, and case studies.
           </p>
-          {/* The faq-other-projects clip is unmapped: its recording says NexusWatch was
-              built with a startup's CTO, which the CV doesn't support. Re-record first. */}
         </div>
 
         <div role="group" aria-label="Filter projects by area" className="mb-6 md:mb-8 flex flex-wrap justify-center gap-2">

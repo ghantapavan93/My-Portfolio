@@ -59,10 +59,9 @@ export function playVoice(key) {
 }
 
 // Text shown when the chat plays a clip while the live LLM isn't connected.
-// Only clips that are mapped somewhere belong here. The other recordings in
-// public/voice/ (faq-*.wav) state figures and claims that no longer match the
-// CV, so they are unmapped and their transcripts were removed (see git history).
-// Re-record with CV-matching wording, then add the transcript back here.
+// Only clips that are mapped somewhere belong here. The old faq-*.wav
+// recordings stated claims that did not match the CV and were deleted.
+// Record new clips with CV-matching wording, then add their transcripts here.
 export const VOICE_SCRIPTS = {
   fallback:
     "Good question — I don't have that detail on hand, but reach me through the contact section or LinkedIn, and I'll answer it personally.",

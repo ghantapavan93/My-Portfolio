@@ -52,35 +52,35 @@ export const contributionsData = [
         category: "Research",
         featured: true,
         bentoSize: "medium",
-        impactHeadline: "Won at GradInnoHack 2025 — built a real-time AI-powered crime detection system from scratch in 48 hours. Click to see the full hackathon story, architecture, and live demo.",
+        impactHeadline: "Won GradInnoHack 2025 as a team with a prototype that turns CCTV footage into reviewable alerts. Click for the hackathon story, how it works, and the live demo.",
         details: {
             role: "AI Engineer (team project)",
-            whatIDid: "Built a CCTV intelligence pipeline that ingests video streams, extracts frames at a configurable cadence (as low as 0.25 seconds), stores frames plus metadata, and runs detection and alert routing to surface high-risk incidents for rapid security triage. Integrated GPT-4 Vision and Claude to generate incident summaries from selected frames, using deterministic keyword gates (snatching, stabbing, robbing, foul play), idempotent processing, and audit-friendly records so alerts stay reliable and explainable.",
-            whyItMattered: "According to the FBI's Crime Clock statistics, a violent crime occurred every 26.3 seconds in the United States — approximately 137 violent crimes per hour. Manually scanning hours of surveillance footage is time-consuming, labor-intensive, and prone to human error. Eagle Eye AI addresses this by integrating AI-powered visual understanding with real-time monitoring, providing law enforcement with a proactive tool for automated suspect detection, enhancing public safety, operational efficiency, and investigative accuracy. There is no current tool that connects surveillance footage with real-time alerts or understands what's happening visually and intelligently flags it for response.",
+            whatIDid: "Worked on a team prototype that saves CCTV frames with OpenCV (1 s apart by default), describes each frame with gpt-4o-mini through LangChain, and flags frames whose description contains a crime-related keyword. A separate script matches a plain-text suspect description against the video summaries with sentence-transformers, and a Streamlit app shows each video with its model-written summaries.",
+            whyItMattered: "According to the FBI's Crime Clock statistics, a violent crime occurred every 26.3 seconds in the United States — approximately 137 violent crimes per hour. Manually scanning hours of surveillance footage is time-consuming, labor-intensive, and prone to human error. The team set out to show that a vision-language model could turn recorded footage into short, reviewable descriptions and alerts.",
             proof: "Competition pitch, live demo, documented LinkedIn recap, and GitHub repository.",
             linkUrl: "https://www.linkedin.com/posts/pavankalyan-ghanta-b20115200_gradinnohack2025-eagleeyeai-ai-activity-7315266190489047041-496I"
         },
         extendedDescription: {
             problemStatement: "According to the FBI's Crime Clock statistics, a violent crime occurred every 26.3 seconds in the United States, equating to approximately 137 violent crimes per hour. In urgent criminal situations such as kidnappings, robberies, or assaults, law enforcement agencies often receive suspect descriptions that include visual details like gender, clothing, accessories, or behavior. Manually scanning hours of surveillance footage to locate suspects is time-consuming, labor-intensive, and prone to human error.",
-            proposedSolution: "Eagle Eye AI is a real-time surveillance intelligence system that detects, understands, and notifies threats from video instantly. The system bridges the gap between law enforcement and live camera feeds, transforming passive video into actionable insight for first responders. It works by identifying people, analyzing interactions, and summarizing what's happening in the scene in human language — with built-in keyword-based threat filtering that scans every generated summary for crime-relevant terms to prioritize high-risk frames and alert authorities immediately.",
-            realWorldScenario: "A female pedestrian, described as an adult wearing a pink saree, was walking alone when an unidentified male suspect approached her from behind and forcefully snatched a gold chain from her neck. YOLOv8 detects both individuals and tracks their movement. The relevant frame is passed to OpenAI Vision, which generates: 'A man is seen approaching a woman in pink attire and appears to snatch something from her neck.' Our keyword engine detects the term 'snatch,' flagging the frame and generating an immediate alert with timestamp and visual reference, enabling responders to act without delay.",
+            proposedSolution: "The hackathon prototype works on recorded video. It saves frames at a fixed interval, asks gpt-4o-mini to describe each frame and summarise the video, and scans every description for crime-related keywords to flag frames for review. The README also describes YOLOv8 person detection; that step is not wired into the committed code.",
+            realWorldScenario: "One test clip shows a chain snatching. For the frame at 5 s, the model wrote that a person in a red outfit was being tackled, 'suggesting a possible altercation or robbery in progress'. The word 'robbery' matched the keyword list, so the frame was saved as an alert in the CSV that the review app reads.",
             technicalHighlights: [
-                "Built a CCTV intelligence pipeline ingesting video streams with configurable frame extraction cadence (as low as 0.25s)",
-                "Integrated GPT-4 Vision and Claude for incident summary generation from selected frames",
-                "Implemented deterministic keyword gates (snatching, stabbing, robbing, foul play) with idempotent processing",
-                "Designed audit-friendly record keeping so alerts stay reliable and explainable",
-                "YOLOv8-based person detection and tracking across video frames"
+                "Frame sampling from recorded video with OpenCV at a configurable interval (1 s by default)",
+                "Frame descriptions and a per-video summary from gpt-4o-mini (vision) through LangChain",
+                "Keyword check over the descriptions (crime, weapon, gun, robbery, assault, shooting, suspect and others) flags frames",
+                "Summaries and alerts saved to CSV for the Streamlit review app",
+                "Suspect matching by sentence-transformers similarity between a text description and each video summary"
             ]
         },
         highlights: [
-            "Built and demoed real-time AI crime detection at GradInnoHack 2025",
-            "CCTV pipeline: video ingestion → frame extraction → GPT-4 Vision analysis → alert routing",
-            "Deterministic keyword gates with idempotent processing for reliable, explainable alerts",
-            "Integrated YOLOv8, GPT-4 Vision, and Claude for multi-model AI analysis",
-            "No existing tool connects surveillance with real-time visual understanding and alerting"
+            "Built and demoed as a team at GradInnoHack 2025",
+            "Pipeline: recorded video → frame sampling → gpt-4o-mini description → keyword check → Streamlit review",
+            "Alerts come from a keyword check over the model's descriptions",
+            "Suspect search by embedding a plain-text description (sentence-transformers)",
+            "Hackathon prototype: no automated tests and no deployment beyond the demo"
         ],
-        skills: ["YOLOv8", "GPT-4 Vision", "Claude", "Real-time Systems", "Python", "Computer Vision", "AI Engineering"],
-        proofTags: ["Hackathon", "AI", "Real-time", "GitHub"],
+        skills: ["OpenCV", "OpenAI API", "LangChain", "sentence-transformers", "Python", "Computer Vision", "Streamlit"],
+        proofTags: ["Hackathon", "AI", "Computer Vision", "GitHub"],
         media: [
             { type: "image", url: "/contributions/Linkedin/Hackathon.jpg", caption: "GradInnoHack 2025 — Eagle Eye AI team and live demo" }
         ],
