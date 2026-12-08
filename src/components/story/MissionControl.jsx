@@ -13,25 +13,25 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 
 const BOOT_LINES = [
   '▸ boot .. pavan/portfolio v2026.07',
-  '▸ loading deployments ......... ✓ 15+ systems live',
-  '▸ syncing wearable pipeline ... ✓ 99% sync success',
-  '▸ eval gates .................. ✓ groundedness 97%',
+  '▸ loading deployments ......... ✓ coach live for 5K–10K subscribers',
+  '▸ syncing health-data pipeline  ✓ ~99.1% sync success',
+  '▸ eval gates .................. ✓ evaluation cases + guardrails',
   '▸ status: ALL SYSTEMS OPERATIONAL',
 ];
 
 const METRICS = [
-  { end: 270, format: (v) => `${Math.round(v)}K+`, label: 'users on platforms he builds', accent: 'from-blue-500 to-cyan-500' },
-  { end: 99.95, format: (v) => `${v.toFixed(2)}%`, label: 'uptime — Krowd Guide live pilot', accent: 'from-emerald-500 to-lime-500' },
-  { end: 274, format: (v) => `${Math.round(v)}ms`, label: 'p95 @ 1,200+ concurrent (Vosyn)', accent: 'from-purple-500 to-pink-500' },
-  { end: 2, format: (v) => `${Math.round(v)}%`, label: 'hallucination rate — down from 8%', accent: 'from-orange-500 to-red-500' },
-  { end: 20, format: (v) => `${Math.round(v)}K`, label: 'people protected at AfroTech', accent: 'from-cyan-500 to-blue-500' },
-  { end: 200, format: (v) => `${Math.round(v)}+`, label: 'students mentored in AI', accent: 'from-pink-500 to-purple-500' },
+  { end: 10, format: (v) => `${Math.round(v / 2)}–${Math.round(v)}K`, label: 'subscribers on the AI health coach he built', accent: 'from-blue-500 to-cyan-500' },
+  { end: 99.1, format: (v) => `~${v.toFixed(1)}%`, label: 'successful health-data sync (Garmin, Health Connect)', accent: 'from-emerald-500 to-lime-500' },
+  { end: 198, format: (v) => `~${Math.round(v)}ms`, label: 'p95 at Krowd Guide, down from ~342 ms', accent: 'from-purple-500 to-pink-500' },
+  { end: 93, format: (v) => `~${Math.round(v)}%`, label: 'predictive accuracy at Krowd Guide, up from ~83%', accent: 'from-orange-500 to-red-500' },
+  { end: 12, format: (v) => `${Math.round(v)}K+`, label: 'users on the Krowd Guide platform', accent: 'from-cyan-500 to-blue-500' },
+  { end: 200, format: (v) => `${Math.round(v)}+`, label: 'learners in 20+ workshops he led', accent: 'from-pink-500 to-purple-500' },
 ];
 
 const RECEIPTS = [
-  '270K+ USERS SERVED', '99.95% UPTIME', '274MS P95', 'HALLUCINATIONS 8% → 2%',
-  '20,000 PROTECTED AT AFROTECH', '15+ SYSTEMS IN PRODUCTION', '+53% AI SUBMISSIONS',
-  '200+ ENGINEERS MENTORED', 'STEM OPT THROUGH 2028', 'RECEIPTS, NOT PROMISES',
+  '5K–10K COACH SUBSCRIBERS', '270K+ COMMUNITY ROLLOUT IN PROGRESS', '~99.1% SYNC SUCCESS', 'P95 ~342 → ~198 MS',
+  '12,000+ USERS AT KROWD GUIDE', 'ACCURACY ~83% → ~93%', '~53% HIGHER PROJECT COMPLETION',
+  '200+ LEARNERS', 'STEM OPT, EAD THROUGH JUNE 2028', 'RECEIPTS, NOT PROMISES',
 ];
 
 export function MissionControl() {

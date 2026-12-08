@@ -24,12 +24,14 @@ const SUGGESTED = [
 ];
 
 // Questions with a pre-recorded answer in Pavan's cloned voice.
-// ("What's your strongest project?" is not mapped: its recording describes
-// EagleEye's designed architecture as if it were built — re-record before re-adding.)
-const QUESTION_CLIPS = {
-  'Why should we hire you?': 'faq-why-strong-engineer',
-  'Experience with RAG, agents & LangGraph?': 'faq-ai-engineer-fit',
-};
+// Nothing is mapped right now. The recordings in public/voice/ state figures
+// and claims that no longer match the CV, so these questions answer as text:
+// - faq-strongest-project describes EagleEye's designed architecture as built.
+// - faq-why-strong-engineer says 270,000 people use the coach (CV: 5,000–10,000
+//   subscribers, rollout to the 270K+ community in progress).
+// - faq-ai-engineer-fit says "hundreds of thousands of users" and LangChain.
+// Re-record with CV-matching wording before mapping a question here again.
+const QUESTION_CLIPS = {};
 
 // Contextual follow-ups shown after an answer — the conversation never dead-ends.
 const FOLLOW_UPS = {

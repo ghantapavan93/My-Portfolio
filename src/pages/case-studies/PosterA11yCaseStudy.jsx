@@ -133,12 +133,12 @@ export function PosterA11yCaseStudy() {
 
             {/* Impact */}
             <section className="text-center space-y-12">
-                <h2 className="text-3xl font-bold italic">The Impact</h2>
+                <h2 className="text-3xl font-bold italic">At a Glance</h2>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-8">
                     {[
-                        { label: "Audit Time", value: "95%", sub: "Reduction" },
-                        { label: "Accuracy", value: "92%", sub: "on WCAG AA" },
-                        { label: "Posters Audited", value: "500+", sub: "during pilot" },
+                        { label: "Layout", value: "YOLOv10", sub: "Detection" },
+                        { label: "Reasoning", value: "Gemini", sub: "1.5 Flash" },
+                        { label: "Standard", value: "WCAG", sub: "AA Checks" },
                         { label: "Remediation", value: "Instant", sub: "Advice" }
                     ].map((stat, i) => (
                         <div key={i} className="space-y-1 font-mono">

@@ -10,8 +10,8 @@ gsap.registerPlugin(ScrollTrigger, useGSAP);
 // directions; scroll fast and they whoosh with you (velocity-reactive).
 // ─────────────────────────────────────────────────────────────────────────────
 
-const ROW_A = ['React', 'Next.js', 'TypeScript', 'React Native', 'Tailwind CSS', 'Node.js', 'FastAPI', 'Flask', 'GraphQL', 'gRPC', 'PostgreSQL', 'MongoDB'];
-const ROW_B = ['LangChain', 'LangGraph', 'RAG', 'PyTorch', 'Gemini', 'OpenAI', 'FAISS', 'Pinecone', 'AWS', 'Docker', 'Kubernetes', 'Terraform', 'Prometheus', 'MLflow'];
+const ROW_A = ['React', 'Next.js', 'TypeScript', 'JavaScript', 'Tailwind CSS', 'Node.js', 'FastAPI', 'Spring Boot', 'PostgreSQL', 'Firebase', 'Supabase', 'Flutter'];
+const ROW_B = ['AWS Bedrock', 'SageMaker', 'LangGraph', 'LangChain', 'RAG', 'OpenAI API', 'Claude API', 'Spark', 'Databricks', 'Snowflake', 'BigQuery', 'AWS', 'Docker', 'Kubernetes'];
 
 function Row({ items, dataAttr, dim }) {
   return (

@@ -53,8 +53,8 @@ export function ProjectsSection() {
       {
         type: "feature_split",
         heading: "'Oats' — Your AI Health Coach",
-        text: "Oats is powered by GPT-4o + RAG, trained on 20K+ biometric data points from Apple Watch and WHOOP APIs. Ask questions like 'Why am I tired today?' and get evidence-backed answers referencing your sleep stages, HRV, strain, and recovery. Multi-turn dialogue keeps context across the entire conversation.",
-        bullets: ["LLM + RAG for Personalized Coaching", "20K+ Biometric Data Points", "Multi-Turn Context Awareness"],
+        text: "Oats is powered by GPT-4o + RAG, with structured outputs and evaluation gates for 20,000+ biometric signals. Ask questions like 'Why am I tired today?' and get evidence-backed answers referencing your sleep stages, HRV, strain, and recovery. Multi-turn dialogue keeps context across the entire conversation.",
+        bullets: ["LLM + RAG for Personalized Coaching", "Evaluation Gates for 20,000+ Biometric Signals", "Multi-Turn Context Awareness"],
         image: "/projects/project-h/thumbnail.webp",
         imageCaption: "Oats AI Coach Interface",
         reverse: false
@@ -99,7 +99,7 @@ export function ProjectsSection() {
           { title: "Demo Success", desc: "Simulates real-world use cases with synthetic data.", icon: "CheckCircle2" },
           { title: "User Feedback", desc: "Highly positive reviews for usability \u0026 content accuracy.", icon: "Star" },
           { title: "Recognition", desc: "Praised by mentors for bridging tech with health.", icon: "Award" },
-          { title: "Sub-second Inference", desc: "90%+ user satisfaction with AWS Lambda deployment.", icon: "Zap" }
+          { title: "Structured Outputs", desc: "Structured outputs with evaluation gates before coaching reaches the user.", icon: "Zap" }
         ]
       }
     ]
@@ -601,15 +601,15 @@ export function ProjectsSection() {
         items: [
           { title: "Lexical Analysis", desc: "Extracting 30+ features like URL length, digit counts, and hyphen ratios.", icon: "Shield" },
           { title: "Host-Based Cues", desc: "Checking domain age, TTL metrics, and SSL certificate validity via API.", icon: "Globe" },
-          { title: "Balanced Dataset", desc: "Trained on 100K+ URLs from PhishTank and legitimate sources.", icon: "Database" },
+          { title: "Balanced Dataset", desc: "Trained on URLs from PhishTank and legitimate sources.", icon: "Database" },
           { title: "Normalization", desc: "Robust pre-processing to handle URL encoding and obfuscation.", icon: "Zap" }
         ]
       },
       {
         type: "feature_split",
         heading: "High-Confidence Classification",
-        text: "Leveraging ensemble models like Random Forest and XGBoost, the classifier achieves 98%+ accuracy. The system doesn't just give a yes/no; it calculates a probability score, allowing security teams to set custom thresholds for automated blocking vs. manual review.",
-        bullets: ["98%+ Model Accuracy", "Probability-Based Scoring", "Ensemble Learning (XGBoost)"],
+        text: "Leveraging ensemble models like Random Forest and XGBoost, the classifier separates phishing from legitimate URLs. The system doesn't just give a yes/no; it calculates a probability score, allowing security teams to set custom thresholds for automated blocking vs. manual review.",
+        bullets: ["Supervised URL Classification", "Probability-Based Scoring", "Ensemble Learning (XGBoost)"],
         image: "/projects/phishingwebsite/thumbnail.webp", // Assuming same thumbnail for now
         imageCaption: "Model Performance & Confusion Matrix",
         reverse: false
@@ -812,7 +812,7 @@ export function ProjectsSection() {
     title: "Poster Accessibility Evaluation Tool",
     tagline: "WCAG-Style Reports in Seconds for Static Media",
     description: "An AI-powered evaluation system that assesses academic posters for accessibility compliance. By combining YOLOv10 object detection with Gemini 1.5 Flash reasoning, it provides instant, actionable feedback on color contrast, hierarchy, and semantic structure.",
-    role: "Lead Developer & AI Researcher",
+    role: "Contributor",
     timeline: "2024",
     type: "Accessibility AI Tool",
     liveUrl: "https://poster-a11y.vercel.app",
@@ -843,7 +843,7 @@ export function ProjectsSection() {
     title: "AetherLabs",
     tagline: "Democratizing AI Through Open-Source Innovation",
     description: "AetherLabs is a collaborative innovation hub dedicated to building accessible, high-impact technology solutions. By bridging the gap between cutting-edge AI research and real-world accessibility challenges, AetherLabs fosters an ecosystem of open-source projects designed to empower researchers, developers, and users alike.",
-    role: "Founder & Lead Architect",
+    role: "Contributor",
     timeline: "2024 - Present",
     type: "Innovation Hub & Research Lab",
     liveUrl: "https://aetherlabs.vercel.app/",
@@ -969,14 +969,14 @@ export function ProjectsSection() {
   const hundredMilesLearnMore = {
     id: "100-miles",
     title: "100 Miles of Summer",
-    tagline: "Premium Event & Experience Prototype",
-    description: "A high-fidelity React Native prototype delivering a buttery-smooth, premium user experience for summer event tracking. Built to demonstrate top-tier mobile interactions, complex animations, and a visually stunning design system that keeps users engaged and moving.",
-    role: "Mobile UX Engineer",
-    timeline: "2024",
-    type: "Mobile Experience Proto",
+    tagline: "Event & Experience Prototype",
+    description: "A high-fidelity Next.js web prototype for summer event tracking, built to explore smooth interactions, animation, and a design system that keeps people engaged and moving.",
+    role: "Full-Stack Developer",
+    timeline: "2026",
+    type: "Web Experience Proto",
     liveUrl: "https://100mosproto.vercel.app/",
     repoUrl: "https://github.com/ghantapavan93/100MoS-Proto",
-    technologies: ["React Native", "Expo", "Reanimated", "TypeScript", "Skia", "Moti"],
+    technologies: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
     heroImage: "/projects/100MoS-Proto/thumbnail.webp",
     gallery: [
       "/projects/100MoS-Proto/thumbnail.webp"
@@ -985,13 +985,13 @@ export function ProjectsSection() {
       {
         type: "intro",
         heading: "The Vision: Capturing the Vibe",
-        text: "Summer isn't just about distance; it's about the feeling. The goal was to build a mobile experience that captures that energy. This prototype isn't just functional—it's visceral. From the moment you launch it, the fluid animations and vibrant aesthetics promise a premium journey, setting a new standard for fitness and event apps."
+        text: "Summer isn't just about distance; it's about the feeling. The goal was to build an experience that captures that energy. This prototype isn't just functional—it's visceral. From the moment you launch it, the fluid animations and vibrant aesthetics promise a premium journey, setting a new standard for fitness and event apps."
       },
       {
         type: "feature_split",
         heading: "Fluid Motion & Interaction",
-        text: "Leveraging React Native Reanimated and Skia, every touch response is instantaneous and delightful. The interface breathes with the user, using micro-interactions to provide deep feedback. It's not just about tracking miles; it's about enjoying every swipe and tap along the way.",
-        bullets: ["60fps Animations", "Gesture-Driven UI", "Haptic Feedback Integration"],
+        text: "Animation and micro-interactions give feedback on every action. The interface responds to the user. It's not just about tracking miles; it's about enjoying every tap along the way.",
+        bullets: ["Smooth Animations", "Interaction-Driven UI", "Design System"],
         image: "/projects/100MoS-Proto/thumbnail.webp",
         imageCaption: "Immersive Home Screen Experience",
         reverse: false
@@ -1003,7 +1003,7 @@ export function ProjectsSection() {
           { title: "Performance", desc: "Optimized render cycles for silky smooth scrolling.", icon: "Zap" },
           { title: "Aesthetics", desc: "Pixel-perfect implementation of a high-end design system.", icon: "Layout" },
           { title: "Architecture", desc: "Clean, modular code structure ready for scale.", icon: "Server" },
-          { title: "Cross-Platform", desc: "Unified code delivering native excellence on iOS & Web.", icon: "Globe" }
+          { title: "Web", desc: "Runs in the browser, deployed on Vercel.", icon: "Globe" }
         ]
       }
     ]
@@ -1276,8 +1276,8 @@ export function ProjectsSection() {
     },
     {
       title: "Project-H: AI-Powered Health Platform",
-      description: "Personalized health platform using React, Tailwind, Node.js, and OpenAI, helping users track fitness with 'Oats' AI coach and integrated biometric data analysis.",
-      tags: ["React", "OpenAI", "Node.js", "Machine Learning"],
+      description: "AI-powered health coaching solution using Python and OpenAI APIs: production-ready prototypes with structured outputs and evaluation gates for 20,000+ biometric signals, with the 'Oats' AI coach.",
+      tags: ["Python", "OpenAI", "Structured Outputs", "Machine Learning"],
       imageUrl: "/projects/project-h/thumbnail.webp",
       liveUrl: "https://projhealth.com",
       githubUrl: "https://github.com/ghantapavan93/project-h",
@@ -1322,8 +1322,8 @@ export function ProjectsSection() {
     },
     {
       title: "100 Miles of Summer",
-      description: "Premium React Native experience for summer event tracking. Features buttery-smooth 60fps animations, intuitive gesture-based UI, and a top-notch design system powered by Skia and Reanimated. The gold standard for mobile interaction.",
-      tags: ["React Native", "Expo", "Reanimated", "Skia", "Top Notch UX"],
+      description: "A Next.js web prototype for summer event tracking: smooth animations, an interaction-driven UI, and a design system built to keep people moving.",
+      tags: ["Next.js", "React", "TypeScript", "Tailwind CSS", "Supabase"],
       imageUrl: "/projects/100MoS-Proto/thumbnail.webp",
       liveUrl: "https://100mosproto.vercel.app/",
       githubUrl: "https://github.com/ghantapavan93/100MoS-Proto",
@@ -1448,8 +1448,8 @@ export function ProjectsSection() {
     },
     {
       title: "Medisync",
-      description: "A secure, HIPAA-compliant web prescription platform connecting doctors, patients, and pharmacies. Streamlines medication management with real-time tracking and digital verification.",
-      tags: ["React", "Node.js", "Healthcare", "HIPAA", "Web App"],
+      description: "A prescription-workflow prototype connecting doctors, patients, and pharmacies, with role-based access and JWT auth. Streamlines medication management with real-time tracking and digital verification.",
+      tags: ["React", "Node.js", "Healthcare", "JWT", "Web App"],
       imageUrl: "/projects/Medisync/thumbnail.webp",
       githubUrl: "https://github.com/ghantapavan93/Medisync",
       onLearnMore: () => setActiveProject(medisyncLearnMore),
@@ -1509,7 +1509,7 @@ export function ProjectsSection() {
     },
     {
       title: "A11yGame - Accessibility Game Portal",
-      description: "Multi-game accessibility learning portal built with React and Firebase, used by 200+ UNT students to engage with accessibility concepts interactively.",
+      description: "Multi-game accessibility learning portal built with React and Firebase, for students to engage with accessibility concepts interactively.",
       tags: ["React", "Tailwind CSS", "Firebase", "Redux"],
       imageUrl: "/projects/a11ygame/thumbnail.webp",
       liveUrl: "https://a11ygamification.vercel.app",
@@ -1565,7 +1565,7 @@ export function ProjectsSection() {
     },
     {
       title: "AI-Powered Phishing URL Classifier",
-      description: "Phishing detection system using supervised ML, analyzing 100K+ URLs with lexical and host-based features to achieve 98%+ model accuracy.",
+      description: "Phishing detection system using supervised ML, classifying URLs with lexical and host-based features.",
       tags: ["Python", "Machine Learning", "Flask", "Cybersecurity"],
       imageUrl: "/projects/phishingwebsite/thumbnail.webp",
       githubUrl: "https://github.com/ghantapavan93/PhishBuster",
@@ -1648,9 +1648,8 @@ export function ProjectsSection() {
           <p className="text-muted-foreground max-w-2xl mx-auto text-sm md:text-base">
             Filter by area — live demos, source code, and case studies.
           </p>
-          <div className="mt-4 flex justify-center">
-            <VoiceButton clip="faq-other-projects" label="Let me walk you through these" />
-          </div>
+          {/* The faq-other-projects clip is unmapped: its recording says NexusWatch was
+              built with a startup's CTO, which the CV doesn't support. Re-record first. */}
         </div>
 
         <div role="group" aria-label="Filter projects by area" className="mb-6 md:mb-8 flex flex-wrap justify-center gap-2">

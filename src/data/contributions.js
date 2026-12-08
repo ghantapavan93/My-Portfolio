@@ -18,8 +18,8 @@ export const contributionsData = [
             linkUrl: null
         },
         highlights: [
-            "Curated and delivered multi-day technical workshops across 4+ languages",
-            "Covered Python, C++, Java, ML, and Generative AI for 50+ participants",
+            "Curated and delivered multi-day technical workshops across several languages",
+            "Covered Python, C++, Java, ML, and Generative AI",
             "Created repeatable playbooks and hands-on coding templates adopted by peers"
         ],
         skills: ["Python", "Machine Learning", "Technical Communication", "C++", "Java", "GenAI"],
@@ -54,7 +54,7 @@ export const contributionsData = [
         bentoSize: "medium",
         impactHeadline: "Won at GradInnoHack 2025 — built a real-time AI-powered crime detection system from scratch in 48 hours. Click to see the full hackathon story, architecture, and live demo.",
         details: {
-            role: "AI Engineer & Lead Developer",
+            role: "AI Engineer (team project)",
             whatIDid: "Built a CCTV intelligence pipeline that ingests video streams, extracts frames at a configurable cadence (as low as 0.25 seconds), stores frames plus metadata, and runs detection and alert routing to surface high-risk incidents for rapid security triage. Integrated GPT-4 Vision and Claude to generate incident summaries from selected frames, using deterministic keyword gates (snatching, stabbing, robbing, foul play), idempotent processing, and audit-friendly records so alerts stay reliable and explainable.",
             whyItMattered: "According to the FBI's Crime Clock statistics, a violent crime occurred every 26.3 seconds in the United States — approximately 137 violent crimes per hour. Manually scanning hours of surveillance footage is time-consuming, labor-intensive, and prone to human error. Eagle Eye AI addresses this by integrating AI-powered visual understanding with real-time monitoring, providing law enforcement with a proactive tool for automated suspect detection, enhancing public safety, operational efficiency, and investigative accuracy. There is no current tool that connects surveillance footage with real-time alerts or understands what's happening visually and intelligently flags it for response.",
             proof: "Competition pitch, live demo, documented LinkedIn recap, and GitHub repository.",
@@ -365,12 +365,12 @@ export const contributionsData = [
         category: "Workshops",
         featured: false,
         bentoSize: "medium",
-        impactHeadline: "Attended seminars, connected with industry leaders, identified real pain points companies face — then led undergrad students to architect and ship 13+ production-grade full-stack applications solving those exact problems.",
+        impactHeadline: "Attended seminars, connected with industry leaders, identified real pain points companies face — then guided undergrad students to architect and build full-stack prototypes for those problems.",
         details: {
             role: "Lead Mentor, Architect & Full-Stack Developer",
             whatIDid: "Attended company seminars and industry workshops to learn what enterprises actually struggle with — from payment fraud to clinical documentation to IoT monitoring. Translated those real-world pain points into structured engineering challenges, then guided undergrad students through the entire product lifecycle: requirements, architecture, implementation, testing, and deployment.",
             whyItMattered: "Proved I can identify market needs, translate them into buildable systems, lead teams of junior developers, and ship working software. Every platform below started as a real pain point heard at a seminar and became a full-stack solution students built under my guidance.",
-            proof: "13+ open-source repositories on GitHub — each with architecture docs, working demos, and the pain point it was built to solve.",
+            proof: "Open-source repositories on GitHub — each with architecture docs, working demos, and the pain point it was built to solve.",
             linkUrl: "https://github.com/ghantapavan93"
         },
         extendedDescription: {
@@ -380,27 +380,27 @@ export const contributionsData = [
                 { name: "FraudWatch", tagline: "Real-Time Fraud Detection & Risk Scoring Engine", painPoint: "Companies lose billions to payment fraud because detection is too slow.", solution: "Built a real-time fraud detection pipeline that scores transactions instantly using ML risk models, flags anomalies, and routes alerts to security teams.", repo: "FRAUDWATCH-REAL-TIME-FRAUD-DETECTION-RISK-SCORING-ENGINE" },
                 { name: "FlowControl Reliability Copilot", tagline: "Agentic AI Ops Prototype Platform", painPoint: "DevOps teams drown in alerts with no intelligent triage.", solution: "Created an agentic AI operations platform that autonomously triages reliability incidents, suggests root causes, and recommends runbook actions.", repo: "FLOWCONTROL-RELIABILITY-COPILOT--AGENTIC-AI-OPS-PROTOTYPE-PLATFORM-" },
                 { name: "CareFlow Scheduler", tagline: "Appointment & Telehealth Demo", painPoint: "Healthcare scheduling is fragmented — patients bounce between portals.", solution: "Built a unified appointment and telehealth platform with real-time availability, video consult integration, and patient notifications.", repo: "CAREFLOW-SCHEDULER-APPOINTMENT-TELEHEALTH-DEMO" },
-                { name: "LLM Document Assistant", tagline: "RAG-Powered Clinical QA System", painPoint: "Clinicians spend 40% of their time searching documents for answers.", solution: "Built a retrieval-augmented generation (RAG) system that ingests clinical documents, indexes them semantically, and lets clinicians ask natural-language questions.", repo: "LLM-Powered-Document-Assistant-Retrieval-Augmented-Clinical-QA-System" },
+                { name: "LLM Document Assistant", tagline: "RAG-Powered Clinical QA System", painPoint: "Clinicians spend too much time searching documents for answers.", solution: "Built a retrieval-augmented generation (RAG) system that ingests clinical documents, indexes them semantically, and lets clinicians ask natural-language questions.", repo: "LLM-Powered-Document-Assistant-Retrieval-Augmented-Clinical-QA-System" },
                 { name: "InsightNotes", tagline: "Clinical Notes Documentation", painPoint: "Clinical note-taking is error-prone and eats into patient time.", solution: "Designed an AI-assisted clinical documentation tool that generates structured notes from conversations, with editable templates and compliance formatting.", repo: "INSIGHTNOTES-CLINICAL-NOTES-DOCUMENTATION-" },
                 { name: "PostPath AI", tagline: "Intelligent Address Validation & Delivery API", painPoint: "Last-mile delivery fails because address validation is garbage.", solution: "Built an intelligent address validation API using fuzzy matching, standardization rules, and ML-based delivery prediction.", repo: "POSTPATH-AI-INTELLIGENT-ADDRESS-VALIDATION-DELIVERY-API-" },
                 { name: "PayStream", tagline: "Embedded Payments Sandbox Platform", painPoint: "Fintech companies need payment testing without touching real money.", solution: "Created a sandbox for embedded payment flows with mock processors, webhook simulation, and transaction lifecycle visualization.", repo: "PAYSTREAM-EMBEDDED-PAYMENTS-SANDBOX-PLATFORM" },
                 { name: "LedgerGuard", tagline: "Double-Entry Ledger Reconciliation Service", painPoint: "Financial reconciliation is done manually in spreadsheets.", solution: "Built an automated double-entry ledger with real-time reconciliation, discrepancy detection, and audit trail generation.", repo: "LEDGERGUARD-DOUBLE-ENTRY-LEDGER-RECONCILIATION-SERVICE" },
                 { name: "PolyglotCore", tagline: "Multimodal Real-Time Localization", painPoint: "Global apps struggle with real-time translation and localization.", solution: "Built a multimodal localization engine supporting text, audio, and image content across languages with contextual adaptation.", repo: "POLYGLOTCORE--MULTIMODAL-REAL-TIME-LOCALIZATION-PROTOTYPE-" },
-                { name: "Secure Notes", tagline: "Next.js + Apollo + MUI Reference Architecture", painPoint: "Developers need a reference architecture for full-stack secure apps.", solution: "Created a production-ready notes app with E2E encryption, GraphQL API, Next.js SSR, Material UI, and role-based access — now used as a starter template.", repo: "SECURE-NOTES-NEXT.JS-APOLLO-MUI-" },
+                { name: "Secure Notes", tagline: "Next.js + Apollo + MUI Reference Architecture", painPoint: "Developers need a reference architecture for full-stack secure apps.", solution: "Created a production-ready notes app with E2E encryption, GraphQL API, Next.js SSR, Material UI, and role-based access.", repo: "SECURE-NOTES-NEXT.JS-APOLLO-MUI-" },
                 { name: "ConnectedGate Intelligence", tagline: "Cloud-Hosted IoT Diagnostics", painPoint: "IoT devices in the field have no centralized monitoring.", solution: "Built a cloud IoT diagnostics dashboard ingesting device telemetry, running anomaly detection, and surfacing actionable diagnostics.", repo: "ConnectedGate-Intelligence-Platform-Cloud-Hosted-IoT-Diagnostics-" },
                 { name: "UnifiedCare Navigator", tagline: "AI-Powered Health Benefits Prototype", painPoint: "Employees can't navigate their own health benefits.", solution: "Created an AI-powered benefits navigation tool answering natural-language coverage questions and recommending optimal plan usage.", repo: "UnifiedCare-Navigator-Full-Stack-AI-Powered-Health-Benefits-Prototype-" },
                 { name: "BriteLens AI", tagline: "Personalized Event Discovery", painPoint: "Event platforms surface generic results with no personalization.", solution: "Built a personalized event discovery engine using collaborative filtering and content-based recommendation.", repo: "BRITELENS-AI-Personalized-Event-Discovery-" }
             ]
         },
         highlights: [
-            "Led undergrad students to build 13+ production-grade full-stack prototypes",
+            "Guided undergrad students to build full-stack prototypes",
             "Every platform started from a real industry pain point heard at seminars",
             "Covered healthcare, fintech, IoT, AI ops, NLP, payments, logistics, and localization",
             "Taught end-to-end: requirements → architecture → implementation → deployment",
-            "Open-source on GitHub — used as reference architectures by new cohorts"
+            "Open-source on GitHub"
         ],
         skills: ["Full-Stack", "System Architecture", "Mentorship", "React", "Next.js", "Python", "Node.js", "GraphQL", "ML", "RAG", "IoT"],
-        proofTags: ["Full-Stack", "13+ Platforms", "Open Source", "Mentorship"],
+        proofTags: ["Full-Stack", "Prototypes", "Open Source", "Mentorship"],
         media: [],
         links: [
             { label: "GitHub Profile", url: "https://github.com/ghantapavan93" }

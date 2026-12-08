@@ -40,22 +40,22 @@ const INTRO_LINES = [
 ];
 
 const STATS = [
-  { end: 15, fmt: (v) => `${Math.round(v)}+`, label: 'AI & full-stack systems deployed to production', grad: 'from-blue-500 to-cyan-500' },
-  { end: 200, fmt: (v) => `${Math.round(v)}+`, label: 'Students mentored in AI & software engineering', grad: 'from-purple-500 to-pink-500' },
-  { end: 10000, fmt: (v) => `${Math.round(v).toLocaleString()}+`, label: 'People using my live safety & health systems', grad: 'from-emerald-500 to-lime-500' },
+  { end: 10000, fmt: (v) => `${Math.round(v / 2).toLocaleString()}–${Math.round(v).toLocaleString()}`, label: 'Subscribers using the AI health coach I built', grad: 'from-blue-500 to-cyan-500' },
+  { end: 200, fmt: (v) => `${Math.round(v)}+`, label: 'Learners in the 20+ hands-on workshops I led', grad: 'from-purple-500 to-pink-500' },
+  { end: 12000, fmt: (v) => `${Math.round(v).toLocaleString()}+`, label: 'Users on the crowd-safety platform I helped take to production', grad: 'from-emerald-500 to-lime-500' },
 ];
 
 const SYS_HEADING = "Systems I've shipped to production";
 const RECEIPTS = [
-  'Medical AI copilot — turns dense diagnoses into plain English',
-  'Real-time crowd-safety platform — live for 20,000+ at AfroTech',
-  'HR automation suite — hands 10+ hours a week back to teams',
-  'RAG knowledge engines — answering at 95%+ accuracy in prod',
+  'AI health coach — 5,000–10,000 subscribers, rolling out to a 270K+ community',
+  'Garmin & Health Connect sync — ~99.1% successful synchronization',
+  'Crowd-safety platform — 12,000+ users, p95 ~342 ms → ~198 ms',
+  'Account linking rebuild — ~91% success as integrations grew to 11,000+',
 ];
 const SYS_TOTAL = RECEIPTS.reduce((n, r) => n + r.length, 0);
 
 const CLOSING_PARAGRAPH =
-  'Most of what I build starts as a personal or observed pain point—confusing medical information, unsafe public spaces, overwhelming admin work—and ends as a working product with real users. I enjoy the full lifecycle: listening to problems, shaping them into clear product ideas, designing data and AI workflows, building the backend and UI, wiring in observability, and iterating until the solution genuinely helps people and the teams who run it.';
+  'Most of what I build starts as a real pain point—health data people can\'t act on, crowded events that feel unsafe, answers buried across campus sites—and ends as working software people use. I enjoy the full lifecycle: listening to problems, shaping them into clear product ideas, designing data and AI workflows, building the backend and UI, wiring in observability, and iterating until the solution genuinely helps people and the teams who run it.';
 
 // Wrap each word of an element in a span for the spring pop. Spaces stay as text
 // nodes (an inline-block span holding only a space collapses to zero width and

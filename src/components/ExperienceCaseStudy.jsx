@@ -6,15 +6,14 @@ import { DecisionCards } from './experience/DecisionCards';
 import { ImpactSlider } from './experience/ImpactSlider';
 import { InteractiveBulletList } from './experience/InteractiveBulletList';
 import { ThematicBackground } from './experience/ThematicBackground';
-import { VosynLatencyDial, KrowdOpsPlayback } from './experience/SignatureScenes';
 import { VoiceButton } from './VoiceButton';
 
 // Roles with a recorded "hear it from me" story in Pavan's cloned voice.
-const EXPERIENCE_CLIPS = {
-    '100mos': 'faq-100mos',
-    'krowd': 'faq-krowdguide',
-    'unt-ai-first': 'faq-unt',
-};
+// Nothing is mapped right now: faq-100mos says 270,000 people use the coach,
+// faq-unt says "submissions" rose 53% (CV: successful project completion ~53%),
+// and faq-krowdguide has no recording (the URL served the HTML page).
+// Re-record with CV-matching wording before mapping a role here again.
+const EXPERIENCE_CLIPS = {};
 
 export const ExperienceCaseStudy = ({ id, onClose }) => {
     const exp = experiences.find(e => e.id === id);
@@ -75,7 +74,7 @@ export const ExperienceCaseStudy = ({ id, onClose }) => {
         const hash = window.location.hash;
         if (hash) {
             const parts = hash.split('?');
-            const mainPart = parts[0]; // e.g., #experience/vosyn#inference
+            const mainPart = parts[0]; // e.g., #experience/krowd#inference
             const queryPart = parts[1]; // e.g., bullet=concurrency
 
             const chapterId = mainPart.split('#').pop();

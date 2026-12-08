@@ -121,12 +121,12 @@ export const CASE_STUDIES = {
   },
 
   'project-h': {
-    role: 'Founder — product, frontend, backend, AI',
+    role: 'Product, frontend, backend, AI',
     context:
       'Fitness apps collect a lot of data and explain very little of it. I wanted a coach that talks about your own plan and progress in plain language.',
     problem: [
       'People get generic advice from chatbots and generic plans from apps; neither adapts to their goals, schedule and preferences.',
-      'The product had to be simple enough for non-technical users and cheap enough to run as a solo founder.',
+      'The product had to be simple enough for non-technical users and cheap enough to run on a small budget.',
     ],
     decisions: [
       {
@@ -144,8 +144,8 @@ export const CASE_STUDIES = {
     ],
     architecture: [
       { name: 'Client', detail: 'React + Vite + Tailwind app.' },
-      { name: 'API', detail: 'Express with auth middleware; coach, diet, workout and questionnaire routes.' },
-      { name: 'AI service', detail: 'OpenAI calls with per-feature prompt files.' },
+      { name: 'API', detail: 'Auth middleware; coach, diet, workout and questionnaire routes.' },
+      { name: 'AI service', detail: 'Python and OpenAI APIs with per-feature prompt files, structured outputs and evaluation gates.' },
       { name: 'Data', detail: 'Firebase Auth and Firestore.' },
     ],
     execution: [
@@ -153,7 +153,7 @@ export const CASE_STUDIES = {
       'Deployed to a live domain, projhealth.com.',
     ],
     outcome: {
-      proof: ['Live at projhealth.com', '200+ users', 'Coach, workout, diet and sleep in one flow'],
+      proof: ['Live at projhealth.com', 'Evaluation gates for 20,000+ biometric signals', 'Coach, workout, diet and sleep in one flow'],
       limitations: ['An MVP — no automated tests yet.', 'Not a medical device and not a source of medical advice.'],
     },
   },

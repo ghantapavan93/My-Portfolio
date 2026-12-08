@@ -18,7 +18,7 @@ export function A11yGameCaseStudy() {
                     A11y<span className="text-primary italic">Game</span>
                 </h1>
                 <p className="text-xl sm:text-2xl text-muted-foreground leading-relaxed max-w-3xl">
-                    An interactive portal designed to teach web accessibility concepts to university students. Built with <span className="text-foreground font-semibold">React</span> and <span className="text-foreground font-semibold">Firebase</span>, it has empowered <span className="text-foreground font-semibold font-mono text-primary">200+ UNT students</span> to master inclusive design.
+                    An interactive portal designed to teach web accessibility concepts to university students. Built with <span className="text-foreground font-semibold">React</span> and <span className="text-foreground font-semibold">Firebase</span>, it helps students learn inclusive design.
                 </p>
             </section>
 
@@ -127,12 +127,12 @@ export function A11yGameCaseStudy() {
 
             {/* Stats Showcase */}
             <section className="text-center space-y-12">
-                <h2 className="text-3xl font-bold italic">Piloted at UNT</h2>
+                <h2 className="text-3xl font-bold italic">At a Glance</h2>
                 <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-8">
                     {[
-                        { label: "Students Engaged", desc: "200+ Graduates" },
+                        { label: "Audience", desc: "University Students" },
                         { label: "Mini-Games", desc: "5 Targeted Modules" },
-                        { label: "Accessibility Score", desc: "Perfect 100/100" },
+                        { label: "Focus", desc: "Inclusive Design" },
                         { label: "Backend", desc: "Firebase Core" }
                     ].map((item, i) => (
                         <div key={i} className="p-6 rounded-xl border border-border/50 bg-secondary/10 space-y-2 group hover:border-primary/50 transition-colors">

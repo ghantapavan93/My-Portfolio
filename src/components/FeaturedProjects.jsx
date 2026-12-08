@@ -99,7 +99,7 @@ export function FeaturedProjects() {
             <span className="bg-gradient-to-r from-blue-500 via-purple-500 to-pink-500 bg-clip-text text-transparent">projects</span>
           </h2>
           <p className="mt-3 text-muted-foreground max-w-2xl mx-auto text-sm md:text-base">
-            A backend that refuses to guess, an applied computer-vision system, and a product with real users — each with a full case study.
+            A backend that refuses to guess, an applied computer-vision system, and an AI health-coaching prototype — each with a full case study.
           </p>
         </div>
         <ul className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
