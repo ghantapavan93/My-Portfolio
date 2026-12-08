@@ -101,11 +101,11 @@ export const contributionsData = [
         category: "Research",
         featured: true,
         bentoSize: "expanded",
-        impactHeadline: "Published peer-reviewed research demonstrating expertise in ML model training, large dataset processing, and encoder-decoder architectures for real-time audio enhancement.",
+        impactHeadline: "A published paper (IJFMR) on speech enhancement with encoder-decoder deep learning models.",
         details: {
             role: "Lead Author & ML Researcher",
-            whatIDid: "Designed a novel speech enhancement system using encoder-decoder deep learning architectures. Trained models on large-scale noisy audio datasets, iterating through fine-tuning cycles to optimize real-time noise reduction on low-compute hardware.",
-            whyItMattered: "Validated my ability to take a research problem from hypothesis to peer-reviewed publication — demonstrating hands-on ML expertise in training huge datasets, fine-tuning model parameters, and writing production-grade research.",
+            whatIDid: "Designed a speech enhancement system using encoder-decoder deep learning architectures. Trained models on large-scale noisy audio datasets, iterating through fine-tuning cycles to optimize real-time noise reduction on low-compute hardware.",
+            whyItMattered: "Took a research problem from hypothesis to a published paper: training models on noisy audio, tuning them, and writing up the results.",
             proof: "Published and indexed in the International Journal For Multidisciplinary Research (IJFMR).",
             linkUrl: "https://www.ijfmr.com/research-paper.php?id=12384"
         },

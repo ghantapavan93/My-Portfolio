@@ -608,7 +608,7 @@ export function ProjectsSection() {
       {
         type: "feature_split",
         heading: "High-Confidence Classification",
-        text: "Leveraging ensemble models like Random Forest and XGBoost, the classifier separates phishing from legitimate URLs. The system doesn't just give a yes/no; it calculates a probability score, allowing security teams to set custom thresholds for automated blocking vs. manual review.",
+        text: "Leveraging ensemble models like Random Forest and XGBoost, the classifier separates phishing from legitimate URLs. The system doesn't just give a yes/no; it outputs a risk score, allowing security teams to set custom thresholds for automated blocking vs. manual review.",
         bullets: ["Supervised URL Classification", "Probability-Based Scoring", "Ensemble Learning (XGBoost)"],
         image: "/projects/phishingwebsite/thumbnail.webp", // Assuming same thumbnail for now
         imageCaption: "Model Performance & Confusion Matrix",
@@ -751,7 +751,7 @@ export function ProjectsSection() {
       {
         type: "feature_split",
         heading: "Performance Validation & Metrics",
-        text: "Rigorous testing ensures the system meets clinical-grade standards. Performance metrics include retrieval accuracy, response relevance, and source attribution quality. The platform was validated against established medical knowledge bases to ensure responses align with current clinical guidelines and best practices.",
+        text: "Testing covers retrieval accuracy, response relevance and source attribution quality. It is a prototype: answers cite their sources so a reader can check them, and it is not a clinical tool.",
         bullets: ["Clinical Accuracy Validation", "Response Quality Metrics", "Evidence Attribution Tracking"],
         image: "/projects/CLINICAL-QUERY-ASSISTANT-USING-RAG-AND-LLMs/performance-report.png",
         imageCaption: "Performance Metrics Dashboard",
@@ -891,7 +891,7 @@ export function ProjectsSection() {
         type: "grid",
         heading: "Innovation Stack",
         items: [
-          { title: "Intelligence Layer", desc: "Gemini, OpenAI, and custom fine-tuned LLMs for specialized tasks.", icon: "Zap" },
+          { title: "Intelligence Layer", desc: "Gemini and OpenAI models for specialized tasks.", icon: "Zap" },
           { title: "Infrastructure", desc: "FastAPI and Next.js for high-speed, scalable deployment.", icon: "Server" },
           { title: "Data Memory", desc: "Pinecone and ChromaDB for high-fidelity semantic recall.", icon: "Database" },
           { title: "Experience", desc: "Tailwind CSS and ShadCN for consistent, accessible UI/UX.", icon: "Layout" }
@@ -1084,7 +1084,7 @@ export function ProjectsSection() {
       {
         type: "feature_split",
         heading: "Metabolic Math + GenAI Creativity",
-        text: "The core engine first performs rigid metabolic calculations (using the Mifflin-St Jeor equation) to determine precise caloric and macro needs. It then passes these constraints to a fine-tuned LLM context, which generates recipes that are mathematically compliant but culinarily creative.",
+        text: "The core engine first performs rigid metabolic calculations (using the Mifflin-St Jeor equation) to determine precise caloric and macro needs. It then passes these constraints to an LLM prompt, which generates recipes that are mathematically compliant but culinarily creative.",
         image: "/projects/dietapp/thumbnail.webp",
         imageCaption: "AI generating a vegan, high-protein plan in real-time.",
         bullets: [

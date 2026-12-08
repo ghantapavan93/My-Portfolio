@@ -46,7 +46,7 @@ export const CASE_STUDIES = {
       { name: 'Fulfil', detail: 'Persisted operation keys, an explicit UNKNOWN state, and reconciliation against the provider.' },
       { name: 'Project', detail: 'Concierge, customer and partner views of one record, with relationship-based authorization.' },
       { name: 'Brief', detail: 'Grounded AI briefing: local Ollama, then Claude, then a deterministic fallback.' },
-      { name: 'Outbox & audit', detail: 'Transactional outbox for exactly-once events; an append-only audit log.' },
+      { name: 'Outbox & audit', detail: 'Transactional outbox: at-least-once delivery, consumers skip duplicates; an append-only audit log.' },
     ],
     execution: [
       'Next.js 16 and React 19 over PostgreSQL, with an embedded Postgres (PGlite) so a reviewer runs everything without Docker.',
