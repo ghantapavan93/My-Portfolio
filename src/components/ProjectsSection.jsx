@@ -53,7 +53,7 @@ export function ProjectsSection() {
       {
         type: "feature_split",
         heading: "'Oats' — the AI coach",
-        text: "Oats answers questions about your plan and progress using the OpenAI API (gpt-4o-mini and gpt-4o in the code). The prompts are built on the server, with the workout and diet prompts in their own files.",
+        text: "Oats answers questions about your plan and progress using the OpenAI API (gpt-4o-mini and gpt-4o in the code). The prompts are built on the server, with the workout and diet prompts in their own files. Structured outputs and evaluation gates for 20,000+ biometric signals.",
         bullets: ["OpenAI API, prompts kept on the server", "Builds on the onboarding questionnaire", "Firebase Auth and Firestore"],
         image: "/projects/project-h/thumbnail.webp",
         imageCaption: "Oats AI coach interface",
@@ -1243,7 +1243,7 @@ export function ProjectsSection() {
     },
     {
       title: "Project-H: AI Health & Fitness Coach",
-      description: "Team MVP with the 'Oats' AI coach, workout and meal plans, and sleep analytics. React, Node/Express, Firebase and the OpenAI API. The original repository belongs to a teammate; my fork is linked.",
+      description: "Team MVP with the 'Oats' AI coach, workout and meal plans, and sleep analytics. React, Node/Express, Firebase and the OpenAI API, with structured outputs and evaluation gates for 20,000+ biometric signals. The original repository belongs to a teammate; my fork is linked.",
       tags: ["React", "Node.js", "Firebase", "OpenAI"],
       imageUrl: "/projects/project-h/thumbnail.webp",
       liveUrl: "https://projhealth.com",

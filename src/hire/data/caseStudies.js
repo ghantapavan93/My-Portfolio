@@ -152,7 +152,7 @@ export const CASE_STUDIES = {
       'Deployed to a live domain, projhealth.com.',
     ],
     outcome: {
-      proof: ['Live at projhealth.com', 'Coach, workout, diet and sleep in one flow'],
+      proof: ['Live at projhealth.com', 'Evaluation gates for 20,000+ biometric signals', 'Coach, workout, diet and sleep in one flow'],
       limitations: ['An MVP — no automated tests yet.', 'Not a medical device and not a source of medical advice.'],
     },
   },

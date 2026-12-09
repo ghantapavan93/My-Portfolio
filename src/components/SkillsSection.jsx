@@ -10,47 +10,6 @@ import { useState } from 'react'
 // Optimized mapping for all technologies with validated Simple Icons slugs
 const getIconMetadata = (name) => {
   const mapping = {
-    // --- Practical skills from cv.md ---
-    "TypeScript": { slug: "typescript", color: "#3178C6" },
-    "JavaScript": { slug: "javascript", color: "#F7DF1E" },
-    "SQL": { slug: "lucide-database", color: "#6366F1" },
-    "AWS Bedrock": { slug: "amazonwebservices", color: "#FF9900" },
-    "SageMaker": { slug: "amazonwebservices", color: "#FF9900" },
-    "Claude / Anthropic API": { slug: "anthropic", color: "#D97757" },
-    "OpenAI API": { slug: "openai", color: "#412991" },
-    "LangGraph": { slug: "langchain", color: "#1C3C3C" },
-    "Embeddings & Vector Search": { slug: "lucide-database", color: "#6EE7B7" },
-    "Agentic Workflows": { slug: "lucide-workflow", color: "#818CF8" },
-    "Structured Outputs": { slug: "lucide-check-circle", color: "#34D399" },
-    "Evaluation & Guardrails": { slug: "lucide-shield-check", color: "#F59E0B" },
-    "Self-hosted models (Ollama)": { slug: "ollama", color: "#000000" },
-    "Next.js": { slug: "nextdotjs", color: "#000000" },
-    "Tailwind CSS": { slug: "tailwindcss", color: "#06B6D4" },
-    "Flutter": { slug: "flutter", color: "#02569B" },
-    "PostgreSQL": { slug: "postgresql", color: "#4169E1" },
-    "Firebase": { slug: "firebase", color: "#FFCA28" },
-    "Supabase": { slug: "supabase", color: "#3FCF8E" },
-    "Databricks": { slug: "databricks", color: "#FF3621" },
-    "Snowflake": { slug: "snowflake", color: "#29B5E8" },
-    "BigQuery": { slug: "googlebigquery", color: "#669DF6" },
-    "Microsoft Fabric": { slug: "lucide-layers", color: "#0078D4" },
-    "Tableau": { slug: "tableau", color: "#E97627" },
-    "AWS": { slug: "amazonwebservices", color: "#FF9900" },
-    "Kubernetes": { slug: "kubernetes", color: "#326CE5" },
-    "Linux": { slug: "linux", color: "#FCC624" },
-    "Observability": { slug: "lucide-activity", color: "#22D3EE" },
-    "Git": { slug: "git", color: "#F05032" },
-    "Vitest": { slug: "vitest", color: "#6E9F18" },
-    "Playwright": { slug: "lucide-check-circle", color: "#2EAD33" },
-    "Claude Code": { slug: "anthropic", color: "#D97757" },
-    "Cursor": { slug: "lucide-terminal", color: "#4ADE80" },
-    "MCP": { slug: "lucide-share-2", color: "#8B5CF6" },
-    "GitHub Copilot": { slug: "githubcopilot", color: "#000000" },
-    // --- Familiar with ---
-    "Gemini API": { slug: "googlegemini", color: "#8E75FF" },
-    "scikit-learn": { slug: "scikitlearn", color: "#F7931E" },
-    "sentence-transformers": { slug: "huggingface", color: "#FFD21E" },
-
     // --- Machine Learning ---
     "Scikit-Learn": { slug: "scikitlearn", color: "#F7931E" },
     "TensorFlow": { slug: "tensorflow", color: "#FF6F00" },
@@ -286,49 +245,51 @@ const SkillCard = ({ name }) => {
 export function SkillsSection() {
   const [activeCategory, setActiveCategory] = useState(0);
 
-  // Every tile is backed by cv.md or by code in a public repo. The first seven
-  // groups are hands-on, practical experience. The last group is familiarity:
-  // tools used in earlier public projects, not claimed as proficiency.
   const skillCategories = [
     {
-      icon: <Code2 className="h-6 w-6" />,
-      title: "Languages",
-      skills: ["Python", "TypeScript", "JavaScript", "Java", "SQL"]
-    },
-    {
       icon: <Brain className="h-6 w-6" />,
-      title: "AI & ML",
-      skills: ["AWS Bedrock", "SageMaker", "Claude / Anthropic API", "OpenAI API", "LangGraph", "LangChain", "Retrieval-Augmented Generation (RAG)", "Embeddings & Vector Search", "Agentic Workflows", "Structured Outputs", "Evaluation & Guardrails", "Self-hosted models (Ollama)"]
-    },
-    {
-      icon: <Layout className="h-6 w-6" />,
-      title: "Frontend & Mobile",
-      skills: ["React.js", "Next.js", "Tailwind CSS", "Flutter", "FlutterFlow"]
+      title: "Machine Learning",
+      skills: ["Scikit-Learn", "TensorFlow", "PyTorch", "Keras", "OpenAI", "Gemini", "Claude", "LLMs", "Transformers", "LangChain", "Retrieval-Augmented Generation (RAG)", "Prompt Engineering", "CNNs", "LSTMs", "Deep Learning", "Model Training", "Real-time Inference APIs", "FAISS", "VectorDBs", "Internal AI Enablement", "Workflow Automation", "LLM Prompt Library", "Pilot Testing", "YoLov10"]
     },
     {
       icon: <Database className="h-6 w-6" />,
-      title: "Backend & Data",
-      skills: ["Node.js", "FastAPI", "Spring Boot", "RESTful API Development", "PostgreSQL", "Firebase", "Supabase", "Pydantic", "Spark", "Databricks", "Snowflake", "BigQuery", "Microsoft Fabric", "Tableau"]
+      title: "Big Data & Analytics",
+      skills: ["Pandas", "NumPy", "SPSS", "SAS", "Matlab (Basics)", "Data Analysis", "Visualization (Tableau, matplotlib, Plotly)", "Spark", "PySpark", "SQL/NoSQL", "Cassandra", "Kafka (Event Streams)", "InfluxDB"]
+    },
+    {
+      icon: <Code2 className="h-6 w-6" />,
+      title: "Frameworks & Libraries",
+      skills: ["Flask", "Spring Boot", "React.js", "Node.js", "Express.js", "jQuery", "FastAPI", "Microservices Architecture", "Firebase Functions", "React Native", "Xamarin", "FlutterFlow", "Pydantic", "Apache Airflow", "Mocha", "Puppeteer"]
     },
     {
       icon: <Cloud className="h-6 w-6" />,
-      title: "Cloud & DevOps",
-      skills: ["AWS", "Docker", "Kubernetes", "Linux", "GitHub Actions (CI/CD)", "Observability", "Git"]
+      title: "Cloud & Infrastructure",
+      skills: ["AWS (EC2, S3, Lambda, SageMaker, IoT)", "Firebase (Auth, Realtime DB, Cloud Messaging)", "Google Cloud (Vertex AI, BigQuery, basic)", "Azure Functions", "Docker", "Terraform (Exploring)", "Jenkins (Intro)", "GitHub Actions (CI/CD)", "Cloud Monitoring (CloudWatch, Prometheus – Exploring)", "Serverless Computing"]
+    },
+    {
+      icon: <Cpu className="h-6 w-6" />,
+      title: "DevOps & Tools",
+      skills: ["Git (GitHub, GitLab, GitHub Copilot)", "CI/CD Pipelines", "Redis", "Microsoft SQL Server", "Elasticsearch APM", "Postman", "MLflow", "Locust", "JIRA", "SonarQube (Intro)", "Confluence", "Replit"]
     },
     {
       icon: <ShieldCheck className="h-6 w-6" />,
-      title: "Testing",
-      skills: ["PyTest", "Vitest", "Playwright"]
+      title: "Security & Testing",
+      skills: ["TLS/SSL", "OWASP ZAP", "NESSUS Essentials", "Vulnerability Assessment", "JUnit", "PyTest", "Secure Authentication", "MFA Integration"]
+    },
+    {
+      icon: <Webhook className="h-6 w-6" />,
+      title: "APIs & Backend",
+      skills: ["RESTful API Development", "JWT/Auth", "Realtime Sync (Firebase)", "WebSockets", "Performance Tuning", "Serverless Functions (AWS Lambda)", "GraphQL"]
+    },
+    {
+      icon: <CpuIcon className="h-6 w-6" />,
+      title: "Architecture & Design",
+      skills: ["RESTful API Design", "Microservices Architecture", "Event-Driven Architecture (Kafka, Scheduler-based)", "Secure Authentication", "Serverless Design", "Distributed Systems"]
     },
     {
       icon: <Sparkles className="h-6 w-6" />,
-      title: "AI Dev Tooling",
-      skills: ["Claude Code", "Cursor", "MCP", "GitHub Copilot"]
-    },
-    {
-      icon: <BookOpen className="h-6 w-6" />,
-      title: "Familiar With",
-      skills: ["Gemini API", "scikit-learn", "sentence-transformers", "FAISS", "NumPy", "Redis", "Express.js", "WebSockets", "React Native"]
+      title: "Core Competencies",
+      skills: ["Full Stack Web Development", "Cloud-Native Architecture", "Microservices Design", "CI/CD Pipelines", "Debugging & Troubleshooting", "DevOps Practices", "Real-Time Application Logic", "Technical Communication", "Mobile App Development", "Product Thinking", "Agile & Cross-Functional Collaboration", "Responsive UI/UX Design", "E-Commerce Systems", "Infrastructure Automation"]
     }
   ];
 
@@ -357,7 +318,7 @@ export function SkillsSection() {
           </div>
 
           <p className="text-muted-foreground max-w-3xl mx-auto text-xl md:text-2xl font-medium tracking-tight leading-snug animate-fade-up opacity-0 [animation-fill-mode:forwards] animation-delay-300">
-            What I use hands-on, from my CV and my public repositories. The last group lists tools I have used in earlier projects, without claiming depth.
+            A specialized arsenal of technologies for high-performance scale, intelligent automation, and autonomous systems.
           </p>
 
           <button

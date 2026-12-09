@@ -69,7 +69,7 @@ export const PROJECTS = [
     summary:
       'Team MVP: an AI health and fitness coach with workout and meal plans and sleep analytics. The original repository belongs to a teammate; my fork is linked.',
     categories: ['AI', 'Product', 'Full-stack'],
-    proof: ['Live at projhealth.com', 'Coach, workouts, diet and sleep in one flow'],
+    proof: ['Evaluation gates for 20,000+ biometric signals', 'Live at projhealth.com', 'Coach, workouts, diet and sleep in one flow'],
     stack: ['React', 'Node.js', 'Firebase', 'OpenAI'],
     status: 'MVP · live',
     image: '/projects/project-h/thumbnail.webp',

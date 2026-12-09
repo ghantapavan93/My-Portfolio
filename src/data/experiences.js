@@ -105,6 +105,7 @@ const roleRecords = [
             { id: "pipeline", title: "Health-Data Sync" },
             { id: "quantumCoach", title: "AI Quantum Health Coach" },
             { id: "mobileOnboarding", title: "Account Linking" },
+            { id: "opsConsole", title: "Ops Console" },
             { id: "evalHarness", title: "Release Safeguards" },
             { id: "visuals", title: "Visuals" }
         ],
@@ -201,6 +202,33 @@ const roleRecords = [
                             layerTags: ["Auth", "UX"],
                             proofs: ["Rebuilt account linking as a multi-stage workflow: raised linking success to ~91%, cut setup abandonment ~22%, and shortened the first sync to ~7 minutes", "Completed integrations grew from ~5,000 to 11,000+ members"],
                             tech: ["React", "TypeScript", "Node.js", "REST APIs"],
+                            src: "/100mos/thumbnail.webp"
+                        }
+                    }
+                ]
+            },
+            opsConsole: {
+                title: "Internal Operations Console",
+                problem: "During peak summer season, the ops team needs real-time visibility into sync health, reconciliation outcomes, and error patterns across thousands of users and multiple wearable providers. Without a dedicated console, debugging sync issues meant SSH-ing into servers and grepping logs.",
+                built: [
+                    "Built a dedicated internal operations console that surfaces sync run history, reconciliation outcomes (success/mismatch/retry), and error state breakdowns",
+                    "Designed provider-level health monitoring showing per-provider sync success rates, latency, and error patterns",
+                    "Implemented quiet list monitoring for flagged users whose data needs manual review"
+                ],
+                how: [
+                    "Used React for the console frontend with real-time polling for sync status updates",
+                    "Built API endpoints that aggregate sync metrics across all providers and surface reconciliation details",
+                    "Designed the console for 'calm summer ops' — the team should be able to monitor the entire platform with minimal stress during peak season"
+                ],
+                bullets: [
+                    {
+                        id: "ops-01",
+                        label: "Calm Summer Ops Console",
+                        receipts: {
+                            metric: "Full Visibility",
+                            layerTags: ["Ops", "Internal"],
+                            proofs: ["Built an internal ops console that gives the team full visibility into sync runs, reconciliation outcomes, and error states — replacing manual log-grepping with a real-time dashboard", "Designed for 'calm summer ops' so the team can monitor thousands of users across multiple wearable providers with minimal stress during peak season"],
+                            tech: ["React", "FastAPI", "PostgreSQL"],
                             src: "/100mos/thumbnail.webp"
                         }
                     }
@@ -775,6 +803,7 @@ const roleRecords = [
             { id: "ragSystems", title: "RAG Assistants" },
             { id: "workshops", title: "Workshops & Teaching" },
             { id: "evalHarness", title: "Debugging Answers" },
+            { id: "publication", title: "Publication & Research" },
             { id: "visuals", title: "Visuals" }
         ],
         narrativeSections: {
@@ -898,6 +927,34 @@ const roleRecords = [
                     }
                 ]
             },
+            publication: {
+                title: "Published Research — Reference Architecture for Modular RAG",
+                problem: "The AI engineering work we did at the Initiative was novel but undocumented. Without a published reference, other universities and teams would have to reinvent the same patterns. We needed to formalize our approach into a reusable reference architecture that others could adopt.",
+                built: [
+                    "Published 'Bridging Technology, Creativity, and Outreach: Responsible AI Education through the AI-First Discovery Initiative' in UNT Scholarly Repository (2025)",
+                    "Documented a reusable reference architecture for modular RAG systems with evaluation, observability, and human-in-the-loop review",
+                    "Formalized the patterns we developed — from intake to evaluation to deployment — into a reproducible blueprint"
+                ],
+                how: [
+                    "Collaborated with faculty advisors to frame the engineering work as a scholarly contribution",
+                    "Documented the full pipeline: modular RAG architecture, evaluation harness design, observability integration, and human-in-the-loop review patterns",
+                    "Published in the UNT Scholarly Repository, making it citable by other researchers and practitioners",
+                    "Designed the architecture to be modular and reusable — any team can adopt the patterns without needing our specific codebase"
+                ],
+                bullets: [
+                    {
+                        id: "pub-01",
+                        label: "UNT Scholarly Repository Publication",
+                        receipts: {
+                            metric: "Published",
+                            layerTags: ["Research", "Architecture"],
+                            proofs: ["Published 'Bridging Technology, Creativity, and Outreach' in UNT Scholarly Repository (2025), documenting a reusable reference architecture for modular RAG systems with evaluation, observability, and human-in-the-loop review", "Formalized the Initiative's engineering patterns into a citable, reproducible blueprint that other universities and teams can adopt"],
+                            tech: ["RAG Architecture", "Evaluation", "Observability"],
+                            src: "/contributions/UNT Library Publication/Symposium photo.webp"
+                        }
+                    }
+                ]
+            },
             visuals: {
                 images: [
                     {
@@ -909,6 +966,16 @@ const roleRecords = [
                         src: "/contributions/Scrappy/scrappy-chat.jpg",
                         alt: "Scrappy AI Assistant — chat interface",
                         caption: "Scrappy's chat: students ask academic questions, draft emails to professors, find research, and explore campus resources."
+                    },
+                    {
+                        src: "/contributions/UNT Library Publication/Symposium photo.webp?v=1",
+                        alt: "UNT Symposium — Research Presentation",
+                        caption: "Presenting at the UNT Symposium, where the AI First Discovery Initiative research was showcased."
+                    },
+                    {
+                        src: "/contributions/Research paper/SUDT.webp?v=1",
+                        alt: "Research Paper — System Design",
+                        caption: "A diagram from the research paper showing the system design of the modular RAG framework developed through the AI First Discovery Initiative."
                     },
                     {
                         src: "/Workshops/outreachmain.webp?v=1",
@@ -1077,14 +1144,14 @@ const roleRecords = [
         dateRange: "Jan 2021 – Feb 2023",
         location: "Chennai, India",
         teamContext: "Backend services and data pipelines for client products, across requirements, testing, code review, CI/CD, deployment, and production troubleshooting.",
-        hookLine: "Built Java/Spring Boot backend services and batch, streaming, and event-driven data pipelines for client products; supported ~99.99% application availability.",
+        hookLine: "Built Java/Spring Boot backend services and batch, streaming, and event-driven data pipelines for client products; supported ~99% application availability.",
         proofMetrics: [
-            { label: "Availability", value: "~99.99%", hint: "Application availability supported across client products." },
+            { label: "Availability", value: "~99%", hint: "Application availability supported across client products." },
             { label: "Backend", value: "Spring Boot", hint: "Java/Spring Boot services, REST APIs, SQL-backed workflows." },
             { label: "Data", value: "Spark", hint: "Python, SQL and Spark on Databricks, Snowflake, Microsoft Fabric and BigQuery." }
         ],
         snapshotProof: [
-            "~99.99% Application Availability",
+            "~99% Application Availability",
             "Java/Spring Boot Services & REST APIs",
             "Batch, Streaming & Event-Driven Pipelines",
             "Databricks · Snowflake · Microsoft Fabric · BigQuery",
@@ -1136,7 +1203,7 @@ const roleRecords = [
                 built: [
                     "Built and maintained Java/Spring Boot backend services, REST APIs, SQL-backed workflows, and validation logic for client products",
                     "Worked across requirements, testing, code review, CI/CD, deployment, and production troubleshooting",
-                    "Supported ~99.99% application availability"
+                    "Supported ~99% application availability"
                 ]
             },
             pipelines: {
@@ -1167,8 +1234,8 @@ const roleRecords = [
             {
                 icon: "Layers",
                 headline: "Backend Services",
-                content: "Built and maintained Java/Spring Boot backend services, REST APIs, SQL-backed workflows, and validation logic for client products, across requirements, testing, code review, CI/CD, deployment, and production troubleshooting; supported ~99.99% application availability.",
-                metric: "~99.99%"
+                content: "Built and maintained Java/Spring Boot backend services, REST APIs, SQL-backed workflows, and validation logic for client products, across requirements, testing, code review, CI/CD, deployment, and production troubleshooting; supported ~99% application availability.",
+                metric: "~99%"
             },
             {
                 icon: "Zap",
@@ -1192,14 +1259,630 @@ const roleRecords = [
         links: {
             caseStudy: "/experience/lineysha"
         }
+    },
+    {
+        id: "robocon",
+        company: "SRM Robocon Team",
+        role: "AI & Vision Systems Intern — SRM Robocon Robotics Team",
+        domainTags: ["Robotics", "AI/ML", "Embedded", "IoT"],
+        dateRange: "Jan 2021 – Feb 2023",
+        location: "SRMIST, Kattankulathur, Chennai, India",
+        teamContext: "Member of SRM Team Robocon — a multidisciplinary robotics team at SRM Institute of Science and Technology competing in ABU Robocon, Smart India Hackathon, Technoaxian, and university events. Built real-time AI, embedded, and IoT systems across 10+ robot projects.",
+        hookLine: "Built real-time YOLOv4 vision pipelines, autonomous SLAM navigation, and IoT sensor systems for 10+ competition-grade robots — from maze-solving micro mice to underwater ROVs.",
+        proofMetrics: [
+            { label: "Robot Projects", value: "10+", hint: "Contributed to 10+ distinct robot builds across competitions and events." },
+            { label: "Detection", value: "Real-time 30fps", hint: "YOLOv4 inference on edge hardware (Raspberry Pi, STM32) at 30fps." },
+            { label: "Competitions", value: "ABU Robocon · SIH · Technoaxian", hint: "Competed in national and international robotics competitions." }
+        ],
+        snapshotProof: [
+            "10+ Robot Projects Shipped",
+            "Real-time 30fps Edge Inference",
+            "SLAM-Based Autonomous Navigation",
+            "98.5% UV-C Sanitization Efficiency (PYRO)",
+            "ABU Robocon · Smart India Hackathon · Technoaxian",
+            "Custom PCB Design & Fabrication",
+            "Environmental Monitoring IoT Systems"
+        ],
+        heroMotif: {
+            title: "SRM Robocon",
+            subtitle: "Robotics & Edge AI"
+        },
+        theme: {
+            accent: "#E25A1C",
+            motif: "circuit",
+            backgroundFx: "svg",
+            iconSet: "line"
+        },
+        topStack: ["Python", "OpenCV", "YOLOv4", "ROS", "C++", "STM32"],
+        groupedTechStack: {
+            "Robotics & Control": ["ROS", "SLAM", "Path Planning", "PID Control", "Kinematics"],
+            "AI & Vision": ["YOLOv4", "OpenCV", "TensorFlow", "Face Recognition", "Object Detection"],
+            "Embedded": ["Raspberry Pi", "STM32", "Arduino Nano", "ESP8266", "Teensy"],
+            "Sensors & IoT": ["Rplidar", "IMU", "BME680", "IR Sensor Arrays", "Pulse Oximeter"],
+            "Hardware": ["Custom PCB Design", "3D Printing", "SolidWorks", "Motor Drivers"]
+        },
+        chapters: [
+            { id: "overview", title: "Overview" },
+            { id: "rosRover", title: "ROS Rover" },
+            { id: "microMouse", title: "Micro Mouse" },
+            { id: "cheepaRobot", title: "Cheepa Robot" },
+            { id: "rov", title: "ROV — Smart India Hackathon" },
+            { id: "teamProjects", title: "Team Project Portfolio" },
+            { id: "visuals", title: "Visuals" }
+        ],
+        narrativeSections: {
+            overview: {
+                title: "A Robotics Lab That Ships Robots That Compete",
+                paragraphs: [
+                    "SRM Team Robocon wasn't an academic exercise — it was a high-pressure engineering team that built competition-grade robots under real deadlines, real weight budgets, and real referee scoring. Based at BEL 604 in SRMIST's Basic Engineering Lab, the team shipped autonomous systems for ABU Robocon (international), Smart India Hackathon (national), Technoaxian (World Robotics Championship), and university-level engineering events.",
+                    "Over two years, I contributed to 10+ robot projects spanning autonomous navigation (SLAM), real-time computer vision (YOLOv4 on edge hardware), IoT environmental sensors, custom PCB design, and underwater ROVs. Every system had a hard constraint: no cloud, no high-end GPUs, and no second chances on the competition floor."
+                ],
+                ownership: [
+                    "Built real-time YOLOv4 vision pipelines for Raspberry Pi and STM32 at 30fps",
+                    "Developed SLAM-based autonomous navigation for indoor security robots",
+                    "Designed IoT sensor systems for environmental monitoring",
+                    "Contributed to custom PCB design and embedded firmware",
+                    "Competed in ABU Robocon, Smart India Hackathon, and Technoaxian"
+                ]
+            },
+            rosRover: {
+                title: "ROS Rover — Autonomous Security & Surveillance Robot",
+                problem: "Traditional security systems rely on fixed cameras with blind spots and manual monitoring. For the Technoaxian 2023 competition (World Robotics Championship), we needed an autonomous robot that could navigate multi-floor indoor environments, create real-time maps, detect humans and identify threats — all without cloud connectivity, running entirely on edge hardware.",
+                built: [
+                    "Developed an autonomous skid-drive robot using ROS (Robot Operating System) with Rplidar, IMU, and camera sensors for real-time indoor navigation",
+                    "Implemented SLAM (Simultaneous Localization and Mapping) for autonomous map creation and navigation through dynamic, unknown environments",
+                    "Built real-time digital twin simulation for testing navigation algorithms before deploying to physical hardware",
+                    "Integrated machine learning models for human detection, face recognition, and hazard identification — all running on-device without cloud dependency",
+                    "Added remote controllability for security teams to override autonomous behavior and manually direct the robot when needed"
+                ],
+                how: [
+                    "Used ROS as the middleware layer, connecting sensor inputs (Rplidar for LIDAR, IMU for orientation, cameras for vision) to navigation and detection outputs through ROS topics and services",
+                    "Implemented SLAM algorithms that build and update a map of the environment in real-time, enabling the rover to navigate floors it has never seen before",
+                    "Ran YOLOv4 for human detection and threat classification on Raspberry Pi, optimized through model pruning and quantization to maintain 30fps inference",
+                    "Built a digital twin in Gazebo simulator to test navigation paths, obstacle avoidance, and edge cases before burning competition time on physical hardware",
+                    "Designed the control architecture for dual-mode operation: fully autonomous patrol and manual teleoperation, switchable in real-time"
+                ],
+                bullets: [
+                    {
+                        id: "rover-01",
+                        label: "SLAM + Edge AI Security Robot",
+                        receipts: {
+                            metric: "Autonomous",
+                            layerTags: ["Robotics", "AI"],
+                            proofs: ["Built an autonomous SLAM-based security robot with Rplidar, IMU, and camera sensors for the Technoaxian 2023 (World Robotics Championship), navigating multi-floor indoor environments without cloud connectivity", "Integrated YOLOv4 human detection, face recognition, and hazard identification running entirely on edge hardware (Raspberry Pi) at 30fps with model pruning and quantization"],
+                            tech: ["ROS", "SLAM", "YOLOv4", "Raspberry Pi", "Rplidar", "IMU"],
+                            src: "/robocon/ros-rover.webp"
+                        }
+                    }
+                ]
+            },
+            microMouse: {
+                title: "Micro Mouse — Autonomous Maze Navigation",
+                problem: "The Technoaxian micro-mouse competition required a robot small enough to fit in maze corridors, fast enough to solve the maze competitively, and smart enough to learn the optimal path — all on a tiny microcontroller with minimal sensor inputs and severe power constraints.",
+                built: [
+                    "Developed a compact, autonomous maze-solving robot with custom chassis design for stability in tight maze corridors",
+                    "Implemented maze-solving algorithms (flood-fill) on a microcontroller, processing IR/ultrasonic sensor data to detect walls and calculate optimal paths",
+                    "Designed the motor control system with precise speed adjustments for accurate turns and straight-line tracking in narrow corridors",
+                    "Built manual override controls (buttons) for speed adjustment, system reset, and start/stop — essential for competition reliability"
+                ],
+                how: [
+                    "Used infrared and ultrasonic sensors to detect walls and open corridors, feeding distance data to the microcontroller at high frequency",
+                    "Implemented flood-fill algorithm for maze exploration: the robot first explores the entire maze, builds an internal map, then calculates and executes the shortest path",
+                    "Tuned PID controllers for motor speed to achieve smooth turns and straight-line accuracy — critical when corridors are only slightly wider than the robot",
+                    "Designed the power system to balance motor torque with battery life, ensuring the robot had enough energy to complete multiple maze runs per competition round"
+                ],
+                bullets: [
+                    {
+                        id: "mouse-01",
+                        label: "Autonomous Maze-Solving Robot",
+                        receipts: {
+                            metric: "Competition-Grade",
+                            layerTags: ["Embedded", "Algorithms"],
+                            proofs: ["Built an autonomous maze-solving micro mouse with flood-fill algorithms, IR/ultrasonic sensing, and PID-tuned motor control for the Technoaxian 2023 competition", "Designed everything from chassis to firmware: custom PCB, sensor integration, motor drivers, and manual override buttons for competition reliability"],
+                            tech: ["Microcontroller", "PID Control", "IR Sensors", "Custom PCB"],
+                            src: "/robocon/micro-mouse.webp"
+                        }
+                    }
+                ]
+            },
+            cheepaRobot: {
+                title: "Cheepa Robot — Portable Air Quality Monitor",
+                problem: "Air quality monitoring traditionally requires expensive, stationary equipment. For the Smart Agro Event organized by the IEI Department, we needed a device that was portable, low-cost, and capable of measuring multiple air quality parameters (VOCs, PM 2.5, CO, pressure, humidity) in real-time — with the added safety requirement of smoke detection and personal health monitoring via pulse oximetry.",
+                built: [
+                    "Designed a bird-inspired portable air quality measuring device using BME680 sensors for comprehensive environmental monitoring",
+                    "Integrated multiple sensor types: VOC detection, PM 2.5 particulate measurement, CO monitoring, pressure sensing, humidity tracking, plus smoke detection sensors",
+                    "Added a pulse oximeter for measuring carbon monoxide exposure levels — critical in agricultural and industrial settings where CO is a silent danger",
+                    "Built an integrated airflow system that draws air samples into the sensors for accurate measurement, not just ambient diffusion",
+                    "Designed real-time OLED display showing all measured parameters simultaneously for immediate on-site readings"
+                ],
+                how: [
+                    "Used BME680 sensor for multi-parameter environmental sensing (VOCs, pressure, humidity, gas resistance) in a single compact package",
+                    "Integrated separate PM 2.5 and smoke sensors for particulate matter and fire safety detection — these parameters require different sensing technologies",
+                    "Built the airflow system using a small fan to actively draw air samples across the sensors, improving measurement accuracy over passive diffusion",
+                    "Designed the enclosure to be lightweight and bird-inspired, making it portable enough for field use — farmers and inspectors can carry it through fields and facilities",
+                    "Used OLED display with I2C communication for real-time data visualization, showing all sensor readings on a single compact screen"
+                ],
+                bullets: [
+                    {
+                        id: "cheepa-01",
+                        label: "Multi-Sensor Air Quality IoT Device",
+                        receipts: {
+                            metric: "6 Parameters",
+                            layerTags: ["IoT", "Sensors"],
+                            proofs: ["Designed a portable, bird-inspired air quality monitor measuring VOCs, PM 2.5, CO, pressure, humidity, and smoke — with pulse oximeter for personal safety monitoring", "Built integrated airflow system and real-time OLED display for accurate field measurements, demonstrated at the Smart Agro Event (IEI Department)"],
+                            tech: ["BME680", "PM 2.5 Sensor", "Pulse Oximeter", "OLED", "Arduino"],
+                            src: "/robocon/cheepa-robot.webp"
+                        }
+                    }
+                ]
+            },
+            rov: {
+                title: "ROV — Underwater Inspection for Hydroelectric Projects",
+                problem: "Hydroelectric project infrastructure requires regular submerged inspections — dam walls, turbine intakes, and sluice gates all need visual assessment. Sending human divers is dangerous, expensive, and causes operational disruptions. The Smart India Hackathon challenge asked us to propose a safer, more efficient solution for continuous underwater monitoring.",
+                built: [
+                    "Proposed and prototyped a Remotely Operated Vehicle (ROV) for submerged inspections of hydroelectric infrastructure, eliminating the need for dangerous human dive operations",
+                    "Designed the ROV for early detection of structural issues, cracks, and biological fouling on dam surfaces and turbine intakes",
+                    "Integrated real-time water quality sensors for environmental monitoring — collecting data on temperature, turbidity, pH, and dissolved oxygen alongside visual inspection",
+                    "Built the control system for remote operation from a shore-based station, with live video feed and sensor data telemetry"
+                ],
+                how: [
+                    "Designed the ROV chassis for underwater stability using buoyancy control and multi-thruster propulsion for precise positioning in currents",
+                    "Integrated underwater cameras with LED illumination for visual inspection in low-visibility dam environments",
+                    "Added environmental monitoring sensors (water quality, temperature, biodiversity indicators) that collect data passively during inspection runs",
+                    "Built the telemetry system for real-time data transmission from the ROV to the shore-based operator station via tethered communication",
+                    "Presented the solution at Smart India Hackathon, demonstrating how ROVs can prevent operational disruptions and support sustainable hydropower operations"
+                ],
+                bullets: [
+                    {
+                        id: "rov-01",
+                        label: "Underwater ROV for Dam Inspection",
+                        receipts: {
+                            metric: "SIH Solution",
+                            layerTags: ["Robotics", "IoT"],
+                            proofs: ["Proposed and prototyped a Remotely Operated Vehicle for submerged hydroelectric infrastructure inspection at Smart India Hackathon — replacing dangerous human dive operations with autonomous underwater monitoring", "Integrated real-time water quality sensors and visual inspection cameras, enabling early detection of structural issues while collecting environmental data for sustainable operations"],
+                            tech: ["ROV", "Underwater Cameras", "Sensors", "Telemetry"],
+                            src: "/robocon/rov.png"
+                        }
+                    }
+                ]
+            },
+            teamProjects: {
+                title: "The Broader Team Portfolio — 10+ Robots Shipped",
+                problem: "Beyond the four featured projects, SRM Team Robocon shipped a diverse portfolio of robots — each designed for a different competition or event, each solving a unique engineering challenge. The common thread: hard real-time constraints, edge computing, and zero tolerance for failure on the competition floor.",
+                built: [
+                    "EVA — Autonomous professor and visitor assistant with AI conversation, speech recognition, face detection, and path planning for campus navigation",
+                    "PYRO — UV-C sanitization robot achieving 98.5% efficiency with omnidirectional mobility, designed for hospitals and labs during the COVID era",
+                    "Spider Bot — Search and rescue robot mimicking spider agility for infrastructure inspection in hazardous environments where wheeled robots cannot operate",
+                    "Elephant & Rabbit Robots — Precision ring-throwing and high-speed component handling robots for ABU Robocon's relay-style competition format",
+                    "IDEX — 3D-printed welding helmet with HDR cameras, infrared imaging, and dot projectors for real-time parameter display during welding",
+                    "Line Follower — Competition bot with 7-channel IR sensor array and Arduino Nano, achieving top-3 finish through advanced sensor integration",
+                    "Pentagonal SCARA Plotter — Five-link robotic arm with Raspberry Pi Pico for precision drawing and educational applications"
+                ]
+            },
+            visuals: {
+                images: [
+                    {
+                        src: "/robocon/ros-rover.webp?v=1",
+                        alt: "ROS Rover — Autonomous Security Robot (CAD Render)",
+                        caption: "CAD render of the ROS Rover — an autonomous skid-drive security robot built for Technoaxian 2023 (World Robotics Championship). The four-wheel-drive chassis houses a Raspberry Pi (visible as the dark board), an Rplidar sensor (the cylindrical unit on top for SLAM mapping), and dual antennas for wireless communication. This robot navigates multi-floor indoor environments autonomously using SLAM, detects humans via YOLOv4, and identifies threats — all on edge hardware without cloud connectivity."
+                    },
+                    {
+                        src: "/robocon/pcb-design.webp?v=1",
+                        alt: "Custom PCB Design — Robocon Control Board",
+                        caption: "Custom-designed PCB for the competition robots, shown in the EDA tool with full component placement. This board integrates motor drivers, voltage sensors, status LEDs, I2C port headers, CAN bus connectors, and a Teensy microcontroller — all on a single board. Custom PCB design was essential because off-the-shelf boards couldn't meet our size, weight, and pin-count requirements for competition robots."
+                    },
+                    {
+                        src: "/robocon/micro-mouse.webp?v=1",
+                        alt: "Micro Mouse — Autonomous Maze-Solving Robot",
+                        caption: "The Micro Mouse robot for Technoaxian 2023 — a compact, autonomous maze navigator. The 3D-printed chassis houses a microcontroller, motor driver board, IR sensors for wall detection, and a LiPo battery. The wide-tread wheels provide grip for precise turns in tight maze corridors. This robot implements flood-fill algorithms to explore, map, and solve mazes autonomously."
+                    },
+                    {
+                        src: "/robocon/cheepa-robot.webp?v=1",
+                        alt: "Cheepa Robot — Portable Air Quality Monitor (CAD Render)",
+                        caption: "CAD render of the bird-inspired Cheepa Robot — a portable air quality monitoring device developed for the Smart Agro Event. The compact enclosure houses BME680 sensors (VOCs, pressure, humidity), PM 2.5 particulate sensors, smoke detectors, a pulse oximeter, an integrated airflow system, and an OLED display. Designed to be field-portable for agricultural and industrial air quality assessment."
+                    },
+                    {
+                        src: "/robocon/rov.png?v=1",
+                        alt: "ROV — Underwater Inspection Vehicle (CAD Render)",
+                        caption: "CAD render of the Remotely Operated Vehicle (ROV) proposed at Smart India Hackathon for hydroelectric infrastructure inspection. The multi-thruster design enables precise underwater positioning, while the modular frame accommodates cameras, LED arrays for illumination in murky dam water, and environmental sensors for water quality monitoring. This ROV replaces dangerous human dive operations with safer, more efficient autonomous inspection."
+                    }
+                ]
+            }
+        },
+        keyDecisions: [
+            { decision: "YOLOv4 over Higher-Accuracy Models", why: "Competition robots run on Raspberry Pi with hard real-time constraints. YOLOv4 hit 30fps on edge hardware; heavier models could not.", tradeoff: "Slight drop in mAP for very small objects, but reliable real-time detection on the competition floor." },
+            { decision: "ROS over Custom Navigation Stack", why: "ROS provided a mature SLAM + navigation ecosystem (gmapping, move_base) that would take months to build from scratch, and the competition deadline was fixed.", tradeoff: "Larger footprint on the Pi, but dramatically faster development and access to the ROS package ecosystem." },
+            { decision: "Custom PCB Design over Off-the-Shelf", why: "Competition weight and size budgets required consolidating motor drivers, sensors, and microcontrollers onto a single board.", tradeoff: "Weeks of PCB design and fabrication time, but lighter, more reliable, and competition-legal hardware." },
+            { decision: "Active Airflow over Passive Diffusion (Cheepa)", why: "Passive sensor exposure gives slow, inaccurate readings in open-air agricultural fields with wind.", tradeoff: "Added fan and ducting complexity, but measurements became reliable enough for real agricultural decision-making." }
+        ],
+        bulletPoints: [
+            {
+                icon: "Bot",
+                headline: "SLAM-Based Autonomous Navigation",
+                content: "Developed the ROS Rover — an autonomous security robot with SLAM mapping, YOLOv4 human detection, and face recognition running on edge hardware for the Technoaxian 2023 (World Robotics Championship).",
+                metric: "Real-time 30fps"
+            },
+            {
+                icon: "Cpu",
+                headline: "Edge AI & Embedded Systems",
+                content: "Built real-time computer vision pipelines running YOLOv4 on Raspberry Pi and STM32 microcontrollers, optimized through model pruning and quantization to maintain 30fps inference under competition latency budgets.",
+                metric: "Edge AI"
+            },
+            {
+                icon: "Thermometer",
+                headline: "IoT Environmental Monitoring",
+                content: "Designed the Cheepa Robot — a bird-inspired portable air quality monitor measuring VOCs, PM 2.5, CO, pressure, humidity, and smoke with real-time OLED display and pulse oximetry for the Smart Agro Event.",
+                metric: "6 Parameters"
+            },
+            {
+                icon: "Anchor",
+                headline: "Underwater ROV for Infrastructure Inspection",
+                content: "Proposed and prototyped a Remotely Operated Vehicle at Smart India Hackathon for hydroelectric dam inspection — replacing dangerous human dive operations with autonomous underwater monitoring and environmental sensing.",
+                metric: "SIH Solution"
+            },
+            {
+                icon: "Users",
+                headline: "10+ Competition-Grade Robots",
+                content: "Contributed to 10+ robot projects across ABU Robocon, Smart India Hackathon, and Technoaxian — spanning SLAM navigation, maze-solving, UV-C sanitization, search-and-rescue, and precision robotic arms.",
+                metric: "10+ Robots"
+            }
+        ],
+        links: {
+            caseStudy: "/experience/robocon",
+            website: "https://www.srmteamrobocon.com/"
+        }
+    },
+    {
+        id: "client-ai",
+        company: "Client project: AI app-blueprint platform",
+        role: "ML/AI Engineer Intern",
+        domainTags: ["AI/ML", "Machine Learning", "Product"],
+        dateRange: "Jul 2020 – Jan 2021",
+        location: "Remote",
+        hookLine: "Built RAG-inspired flows that turned natural language into structured app blueprints.",
+        proofMetrics: [
+            { label: "Orchestration", value: "FastAPI", hint: "High-performance API layer." },
+            { label: "Search", value: "FAISS", hint: "Vector similarity search." },
+            { label: "ML Logic", value: "Semantic Parser", hint: "Intent-to-blueprint mapping." },
+            { label: "Schema", value: "JSON-Schema", hint: "Blueprint validation." }
+        ],
+        heroMotif: {
+            title: "AI App Blueprints",
+            subtitle: "Blueprint workflows"
+        },
+        theme: {
+            accent: "#000000",
+            motif: "notebook",
+            backgroundFx: "svg",
+            iconSet: "duotone"
+        },
+        topStack: ["Python", "FastAPI", "FAISS", "Docker", "JSON-Schema", "Pydantic", "Semantic Search"],
+        fullStackByLayer: {
+            API: ["FastAPI", "RESTful Orchestration", "Python"],
+            Data: ["FAISS Vector Store", "Structured Blueprint JSON"],
+            ML: ["Semantic Parsing", "Intent Classification", "Blueprint Ranking", "Retrieval Workflows"],
+            Infra: ["Docker", "AWS ECS", "GCP Cloud Run"],
+            Observability: ["Versioned Rules", "Coherence Scoring", "JSON Validation"]
+        },
+        chapters: [
+            { id: "overview", title: "Overview" },
+            { id: "discovery", title: "Discovery" },
+            { id: "systems", title: "Systems" },
+            { id: "gen-ai", title: "ML Flow" },
+            { id: "proof", title: "Proof" },
+            { id: "visuals", title: "Visuals" }
+        ],
+        narrativeSections: {
+            overview: {
+                paragraphs: [
+                    "The client was a platform for AI-assisted app building. On this project I worked on systems that helped close the gap between a user's natural language idea and a structured, buildable application blueprint.",
+                    "This involved building a robust orchestration layer that could validate generated outputs, handle ambiguity, and map vague intents to specific software architectures."
+                ],
+                ownership: [
+                    "Architected intent-to-blueprint orchestration using FastAPI",
+                    "Implemented early RAG patterns with FAISS for intent mapping",
+                    "Designed fallbacks for ambiguous user specifications",
+                    "Collaborated with product teams to define the 'Spec-to-Code' bridge"
+                ]
+            },
+            discovery: {
+                title: "The Problem: The Intent-to-Architecture Gap",
+                problem: "Translating a user's 'I want an Uber for cats' into a technical reality requires more than just code; it requires a structured blueprint of features, data schemas, and user flows. Manual specification gathering was slow and prone to human error. We needed a machine-learning-assisted system that could parse intent and propose a coherent software structure instantly.",
+                built: [
+                    "Developed semantic mapping systems that identified core 'entities' and 'features' from raw text inputs",
+                    "Built a blueprint generator that produced valid JSON schemas describing intended app functionality",
+                    "Created a 'Similar Blueprint' search tool to help users refine their ideas based on existing successful architectures"
+                ],
+                how: [
+                    "Used FAISS (Facebook AI Similarity Search) to index thousands of existing feature descriptions, allowing us to find the closest technical matches for any given user request",
+                    "Structured the data layer to treat 'Features' as reusable components that could be ranked, selected, and placed into a new blueprint",
+                    "Implemented JSON-Schema as the source of truth, ensuring generated blueprints were always machine-readable and valid"
+                ]
+            },
+            systems: {
+                title: "System Architecture: Orchestration & Validation",
+                built: [
+                    "Designed a middleware layer that buffered generated blueprint responses, ensuring invalid structures did not ship to the frontend",
+                    "Implemented versioned rule and template storage, allowing us to iterate on generation logic without breaking production flows",
+                    "Created an internal dashboard to monitor blueprint performance and coherence scores across different user demographics"
+                ],
+                how: [
+                    "Developed 'Validation Gates'—small, specialized scripts that checked the AI's output for specific structural requirements before proceeding",
+                    "Leveraged FastAPI for its high concurrency and pydantic models, providing a second layer of type-safety for generated outputs",
+                    "Tested semantic parsing, few-shot examples, and schema-first validation techniques to improve blueprint accuracy"
+                ]
+            },
+            genAi: {
+                title: "ML-Assisted Workflows: Retrieval & Blueprinting",
+                built: [
+                    "Built chained workflow steps where one structured output became validation context for the next",
+                    "Optimized retrieval by injecting relevant blueprint snippets into the generation context dynamically",
+                    "Refined blueprint templates to behave like a senior technical lead's checklist, improving architecture quality"
+                ],
+                how: [
+                    "Implemented a retrieval-augmented approach: searching for relevant technical docs and injecting them into the workflow to ground generated responses",
+                    "Balanced creative intent vs. technical constraints by enforcing deterministic anchor points within the workflow",
+                    "Experimented with structured summarization patterns that converted technical requirements into buildable task lists"
+                ]
+            },
+            proof: {
+                title: "The Result: Faster Spec to Build",
+                bullets: [
+                    "Dramatically reduced the time required to move from 'Concept' to 'Technical Blueprint'",
+                    "Isolated specific 'Intent Mismatches' through iterative coherence monitoring",
+                    "Established foundational blueprinting patterns later used for the platform's assistant workflows"
+                ]
+            },
+            visuals: {
+                images: [
+                    {
+                        src: "/srm/client-ai/blueprint-flow.png",
+                        alt: "Intent-to-Blueprint Flow Diagram",
+                        caption: "A visualization of the orchestration layer: Natural language input → FAISS vector search → blueprint generation → JSON Schema validation → Structured API output."
+                    },
+                    {
+                        src: "/srm/client-ai/schema-editor.png",
+                        alt: "Blueprint Validation Interface",
+                        caption: "The internal validation dashboard showing real-time coherence scoring of generated schemas against historical success patterns."
+                    }
+                ]
+            }
+        },
+        interactiveBullets: [],
+        keyDecisions: [
+            { decision: "FAISS over Traditional Search", why: "Traditional keyword search failed to understand the 'vibe' of complex app requests; vector search captured semantic intent.", tradeoff: "Required maintaining an embedding pipeline and managing vector index updates." },
+            { decision: "Stateless Workflow Chaining", why: "To keep the API resilient and horizontally scalable, we pushed state back to the client/database rather than holding generation context in memory.", tradeoff: "Slightly higher latency per request due to context re-injection." },
+            { decision: "Schema-First Blueprinting", why: "Structured JSON and technical task lists needed predictable validation before they could be trusted by downstream product flows.", tradeoff: "Required tighter templates and validation gates, but improved reliability." }
+        ],
+        links: {
+            caseStudy: "/experience/srm"
+        }
+    },
+    {
+        id: "client-web",
+        company: "Client project: website-builder platform",
+        role: "Full Stack Developer Intern",
+        domainTags: ["Web Development", "Frontend", "SEO"],
+        dateRange: "Jul 2019 – Jul 2020",
+        location: "Remote",
+        hookLine: "Built web development workflows mapping user intent to SEO-optimized page structures.",
+        proofMetrics: [
+            { label: "Focus", value: "Web UI", hint: "Responsive page layouts." },
+            { label: "DB", value: "Firebase", hint: "Real-time sync for editors." },
+            { label: "Stack", value: "HTML/CSS · JS", hint: "Frontend web development." },
+            { label: "SEO", value: "Semantic", hint: "Search-friendly markup." }
+        ],
+        heroMotif: {
+            title: "Web Layouts",
+            subtitle: "Web development workflows"
+        },
+        theme: {
+            accent: "#E97627",
+            motif: "notebook",
+            backgroundFx: "css",
+            iconSet: "line"
+        },
+        topStack: ["HTML/CSS", "JavaScript", "Firebase", "REST APIs", "Responsive UI", "SEO"],
+        fullStackByLayer: {
+            Frontend: ["HTML/CSS", "JavaScript", "Responsive Layouts", "Semantic HTML"],
+            API: ["REST API Integration", "Form Handling", "Client-Side Validation"],
+            Data: ["Firebase Realtime DB", "NoSQL"],
+            Web: ["SEO Metadata", "Accessibility Basics", "Reusable UI Sections"],
+            Infra: ["GCP Deployment", "Static Hosting", "Environment Config"],
+            Observability: ["Quality Gates", "Content Checks", "SEO Audit Logs"]
+        },
+        chapters: [
+            { id: "overview", title: "Overview" },
+            { id: "product", title: "Product" },
+            { id: "systems", title: "Systems" },
+            { id: "ai-flow", title: "AI-Flow" },
+            { id: "impact", title: "Impact" },
+            { id: "visuals", title: "Visuals" }
+        ],
+        narrativeSections: {
+            overview: {
+                paragraphs: [
+                    "The client was an early website-builder company. Long before today's no-code tools became household names, we were experimenting with how user intent could become a fully structured, SEO-optimized web layout.",
+                    "As a Full Stack Developer Intern, my role centered on the bridge between content strategy, frontend implementation, Firebase-backed editing, and render-ready HTML structures. I helped define mapping logic that ensured generated pages didn't just look good, but also followed strict semantic and SEO rules."
+                ],
+                ownership: [
+                    "Built responsive web interfaces and REST-connected UI flows for real-time layout generation",
+                    "Integrated Firebase for collaborative, real-time layout editing",
+                    "Created reusable HTML/CSS section templates with semantic wrappers",
+                    "Collaborated with designers to define layout constraints, spacing rules, and responsive behavior"
+                ]
+            },
+            product: {
+                title: "The Vision: Automated Marketing Layouts",
+                problem: "Small businesses and marketing teams often struggle to move from a 'Content Doc' to a 'Landing Page'. The design-to-development cycle was too slow for rapid testing. We wanted to build a tool where a user could type their value proposition and get a structured, sectioned landing page proposal in seconds.",
+                built: [
+                    "Implemented layout-intent parsers that translated marketing goals (e.g., 'Lead Gen', 'Event Info') into specific section hierarchies",
+                    "Built a real-time 'Editor Sync' layer using Firebase, allowing multiple users to tweak generated sections simultaneously",
+                    "Created simple SEO automation rules that injected targeted keywords into generated page structures"
+                ],
+                how: [
+                    "Mapped specific marketing 'Intents' to predefined component sets: Hero, Features, Testimonial, and CTA",
+                    "Utilized Firebase's real-time listeners to ensure that whenever a generated section updated, all concurrent editors saw the change instantly",
+                    "Designed the frontend to treat generated layouts as proposals that could be manually refined by the user"
+                ]
+            },
+            systems: {
+                title: "System Design: Prototype to Persistence",
+                built: [
+                    "Architected backend-facing web flows to manage user sessions and structured layout requests",
+                    "Established a structured NoSQL schema in Firebase to store versioned 'User Projects'",
+                    "Implemented quality gates that stripped out non-semantic or broken HTML tags from generated layouts"
+                ],
+                how: [
+                    "Developed a validation cleaner to handle common formatting quirks in generated HTML",
+                    "Built the backend as a stateless API, passing context through the request payload to maintain simplicity",
+                    "Built a clean, documented interface for frontend components to request, edit, and persist page structures"
+                ]
+            },
+            aiFlow: {
+                title: "Web Workflows: Intent Mapping",
+                built: [
+                    "Defined content-mapping patterns to distinguish section titles, section copy, CTAs, and metadata",
+                    "Applied semantic parsing techniques to extract keywords, imagery themes, and page intent from user input",
+                    "Contributed to a style system that allowed users to select tone, structure, and visual direction for website generation"
+                ],
+                how: [
+                    "Crafted web-content rules that enforced hierarchy, readability, and clean section structure",
+                    "Used early NLP libraries to stem and tokenize user inputs for better keyword enrichment",
+                    "Balanced creative copy needs with technical accuracy, semantic markup, and SEO structure"
+                ]
+            },
+            impact: {
+                title: "The Result: SEO-First Generation",
+                bullets: [
+                    "Proved that structured web schemas could reach 80%+ structural accuracy in early testing",
+                    "Significantly lowered the technical barrier for non-designers to prototype landing pages",
+                    "Laid the groundwork for semantic-first web generation, prioritizing SEO over purely aesthetic placeholders"
+                ]
+            },
+            visuals: {
+                images: [
+                    {
+                        src: "/srm/client-web/layout-gen.png",
+                        alt: "Web Layout Generation Engine",
+                        caption: "A screenshot of the early prototype: A single sentence input generating a structured five-section landing page blueprint."
+                    }
+                ]
+            }
+        },
+        interactiveBullets: [],
+        keyDecisions: [
+            { decision: "Firebase for State Management", why: "Wanted immediate, collaborative feedback while page sections changed in real time; traditional polling was too slow.", tradeoff: "Limited query capabilities compared to SQL, but perfect for document-based project storage." },
+            { decision: "Semantic HTML over Div-Soup", why: "Ensured generated pages were SEO-ready by default, providing more value than simple visual builders.", tradeoff: "Required stricter layout templates and validation rules to enforce specific tag structures." },
+            { decision: "Firebase for Fast Iteration", why: "Realtime database listeners made collaborative editing simple and kept prototype velocity high.", tradeoff: "Less relational query power than SQL, but faster for document-style layout editing." }
+        ],
+        links: {
+            caseStudy: "/experience/srm"
+        }
     }
 ];
 
 const byId = Object.fromEntries(roleRecords.map((r) => [r.id, r]));
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SRM Institute of Science and Technology, Jul 2019 – Feb 2023.
+// Industry client projects taken on through the institute, alongside SRM Team
+// Robocon (the institute's robotics team). Client names are not shown.
+// Shown as ONE role with engagements, not separate jobs.
+// ─────────────────────────────────────────────────────────────────────────────
+const SRM_ENGAGEMENTS = [
+    { id: "robocon", client: "SRM Team Robocon", focus: "Real-time vision & autonomy", kind: "Institute robotics team", icon: "Zap", metric: "10+ robots" },
+    { id: "client-ai", client: "Client project: AI app blueprints", focus: "Natural language → app blueprints", kind: "Client project", icon: "Layers", metric: "RAG + FAISS" },
+    { id: "client-web", client: "Client project: website builder", focus: "Full-stack web platform", kind: "Client project", icon: "ShieldCheck", metric: "Firebase · SEO" },
+];
+
+const DEEP_DIVE_CHAPTER = { robocon: "rosRover", "client-ai": "discovery", "client-web": "product" };
+
+function srmTenure() {
+    const engagements = SRM_ENGAGEMENTS.map((e) => ({
+        ...e,
+        dateRange: byId[e.id].dateRange,
+        outcome: byId[e.id].hookLine,
+    }));
+
+    const narrativeSections = {
+        overview: {
+            title: "One Institution, Three Engagements",
+            paragraphs: [
+                "From 2019 to 2023 I worked through SRM Institute of Science and Technology on industry client projects the institute took on (a website-builder platform, then an AI app-blueprint platform) while building with SRM Team Robocon, the institute's competition robotics team.",
+                "The common thread: take a fuzzy real-world problem and ship something that runs under hard constraints: low-power edge hardware, real-time competition deadlines, and ambiguous user intent.",
+            ],
+            ownership: engagements.map((e) => `${e.client} — ${e.outcome}`),
+        },
+        visuals: {
+            images: SRM_ENGAGEMENTS.flatMap(({ id }) => byId[id].narrativeSections.visuals?.images || []),
+        },
+    };
+    for (const e of engagements) {
+        const src = byId[e.id].narrativeSections;
+        const deep = src[DEEP_DIVE_CHAPTER[e.id]] || {};
+        narrativeSections[`srm-${e.id}`] = {
+            title: `${e.client} — ${e.focus}`,
+            problem: src.overview.paragraphs[0],
+            built: src.overview.ownership,
+            how: deep.how,
+        };
+    }
+
+    return {
+        id: "srm",
+        company: "SRM Institute of Science and Technology",
+        shortName: "SRM IST",
+        role: "AI & Software Engineer — Industry Client Projects & Robotics",
+        domainTags: [...new Set(SRM_ENGAGEMENTS.flatMap(({ id }) => byId[id].domainTags))],
+        dateRange: "Jul 2019 – Feb 2023",
+        location: "Chennai, India",
+        teamContext:
+            "Industry client projects taken on through SRM IST (a website-builder platform and an AI app-blueprint platform), alongside SRM Team Robocon, the institute's competition robotics team.",
+        hookLine:
+            "Shipped ML and full-stack work on SRM's industry client projects while building real-time vision and autonomy for SRM Team Robocon.",
+        proofMetrics: [
+            { label: "Robot Builds", value: "10+", hint: "Competition-grade robots with SRM Team Robocon (ABU Robocon, SIH, Technoaxian)." },
+            { label: "Edge Vision", value: "30fps", hint: "Real-time YOLOv4 on Raspberry Pi and STM32." },
+            { label: "Client Projects", value: "2", hint: "An AI app-blueprint platform and a website-builder platform." },
+        ],
+        snapshotProof: [
+            "10+ competition-grade robots shipped",
+            "Real-time 30fps edge inference",
+            "NL → app-blueprint orchestration (FastAPI + FAISS)",
+            "Firebase-backed real-time web editing",
+        ],
+        overviewHeadline: ["One institution,", "three engagements."],
+        heroMotif: { title: "Industry Client Projects", subtitle: "ML, full-stack & robotics through SRM IST" },
+        theme: byId.robocon.theme,
+        topStack: ["Python", "OpenCV", "YOLOv4", "FastAPI", "ROS", "Firebase"],
+        groupedTechStack: byId.robocon.groupedTechStack,
+        engagements,
+        bulletPoints: engagements.map((e) => ({
+            icon: e.icon,
+            headline: e.client,
+            metric: e.metric,
+            content: `${e.kind} · ${e.dateRange}. ${e.outcome}`,
+        })),
+        chapters: [
+            { id: "overview", title: "Overview" },
+            ...engagements.map((e) => ({ id: `srm-${e.id}`, title: e.client })),
+            { id: "visuals", title: "Visuals" },
+        ],
+        narrativeSections,
+        keyDecisions: [
+            ...byId.robocon.keyDecisions.slice(0, 2),
+            ...byId["client-ai"].keyDecisions.slice(0, 1),
+            ...byId["client-web"].keyDecisions.slice(0, 1),
+        ],
+        links: { caseStudy: "/experience/srm", website: byId.robocon.links?.website },
+    };
+}
 
 export const experiences = [
     byId["100mos"],
     byId.krowd,
     byId["unt-ai-first"],
     byId.lineysha,
+    srmTenure(),
 ];

@@ -55,19 +55,19 @@ const techStackGroups = [
     label: 'Backend',
     icon: <Server className="w-3 h-3" />,
     gradient: 'from-emerald-500 to-teal-500',
-    techs: ['Node.js', 'FastAPI', 'PostgreSQL', 'Spring Boot'],
+    techs: ['Node.js', 'FastAPI', 'PostgreSQL', 'GraphQL'],
   },
   {
     label: 'AI / ML',
     icon: <BrainCircuit className="w-3 h-3" />,
     gradient: 'from-purple-500 to-pink-500',
-    techs: ['Python', 'LangGraph', 'OpenAI API', 'Claude API'],
+    techs: ['TensorFlow', 'LangChain', 'OpenAI', 'Python'],
   },
   {
     label: 'DevOps',
     icon: <Container className="w-3 h-3" />,
     gradient: 'from-orange-500 to-red-500',
-    techs: ['AWS', 'Docker', 'GitHub Actions', 'Linux'],
+    techs: ['AWS', 'Docker', 'GitHub Actions', 'Terraform'],
   },
 ];
 

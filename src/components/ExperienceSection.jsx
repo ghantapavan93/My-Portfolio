@@ -50,9 +50,7 @@ export function ExperienceSection() {
   useEffect(() => {
     const hash = window.location.hash;
     if (hash.startsWith('#experience/')) {
-      const rawId = hash.split('/')[1].split('#')[0];
-      // The Chennai role used to live at #experience/srm; keep old links working.
-      const id = rawId === 'srm' ? 'lineysha' : rawId;
+      const id = hash.split('/')[1].split('#')[0];
       const targetExp = experiences.find(e => e.id === id);
       if (targetExp) {
         setOpenCaseStudyId(id);
